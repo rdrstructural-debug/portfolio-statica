@@ -135,6 +135,16 @@ export const life = {
     ["Social projects", "I contributed to several of my mother’s social projects, photographing activities and helping carry materials."],
     ["Music and the mind", "I play guitar and like reading about psychology, the mind and neurology."],
   ],
+  momentsTitle: "Moments",
+  // [arquivo, texto alternativo, legenda]
+  moments: [
+    ["momento-olimpico.jpg", "Rodolfo sitting in a Grêmio jacket on a plaza outside the Olímpico stadium", "Waiting for a Grêmio match at the Olímpico stadium."],
+    ["momento-ensino-medio.jpg", "A large group of high school classmates posing and goofing around on a school court", "High school, in a public school, goofing around with my classmates."],
+    ["momento-cachorra.jpg", "Rodolfo holding his small dog close to his face", "With my first dog, the one I was crazy about."],
+    ["momento-gilmour.jpg", "David Gilmour and a bassist on stage in front of a huge round screen showing South America", "David Gilmour live, in 2015."],
+    ["momento-irma.jpg", "Rodolfo with his sister, who is smiling and sticking out her tongue", "With my sister, who lives in the United States. I have not seen her for a long time."],
+    ["momento-voluntariado.jpg", "Rodolfo in a blue hoodie and yellow cap sitting beside red earth during volunteer work", "During a volunteer work I was doing."],
+  ] as (readonly string[])[],
   mindNote:
     "I am a very strong enthusiast of psychology, and I read a lot. Carl Gustav Jung is my favorite author: I am a fan of his mysticism, his archetypes and the way he looks at the deepest layers of the human mind. That is why this video is here. It is a study of his analytical psychology, narrated in Portuguese, with English subtitles.",
   // [legenda, arquivo de vídeo, pôster]

@@ -223,6 +223,17 @@ export default function App() {
         <Section id="vida" label="02 / My life · it’s not just engineering" title={life.title}>
           <p className={BODY}>{life.lead}</p>
           <Cards list={life.cards} />
+          <h3 className={H3}>{life.momentsTitle}</h3>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {life.moments.map(([f, alt, cap]) => (
+              <figure key={f} className="flex flex-col gap-2">
+                <a href={media(f)} target="_blank" rel="noreferrer" className="block overflow-hidden bg-white/5">
+                  <img src={media(f)} alt={alt} loading="lazy" className="aspect-[4/5] w-full object-cover" />
+                </a>
+                <figcaption className="text-sm text-white/70">{cap}</figcaption>
+              </figure>
+            ))}
+          </div>
           {life.groups.map(([t, l]) => (
             <div key={t} className="flex flex-col gap-4">
               <h3 className={H3}>{t}</h3>
