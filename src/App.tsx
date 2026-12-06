@@ -229,14 +229,6 @@ export default function App() {
               <Clips list={l} />
             </div>
           ))}
-          <h3 className={H3}>{life.youtubeTitle}</h3>
-          <div className="flex flex-col gap-3 text-lg">
-            {life.youtube.map(([t, href]) => (
-              <a key={href} href={href} target="_blank" rel="noreferrer" className={LINK}>
-                {t} ↗
-              </a>
-            ))}
-          </div>
         </Section>
 
         {/* Engineering */}

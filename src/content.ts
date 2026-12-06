@@ -163,11 +163,6 @@ export const life = {
     ],
     ["Table tennis", [["Sport · Table tennis rematch · 0:12", "mesa-pingpong.mp4", "poster-mesa-pingpong.jpg"]]],
   ] as [string, (readonly [string, string, string])[]][],
-  youtubeTitle: "The crowd, on YouTube",
-  youtube: [
-    ["Te dou a vida: Grêmio vs Atlético-MG, Copa do Brasil 26 · video by Richard Ducker", "https://www.youtube.com/watch?v=H2CXgEYBuy8"],
-    ["Grêmio crowd show in the match against Mirassol · video by Richard Ducker", "https://www.youtube.com/watch?v=r3_jwsP1XYw"],
-  ],
 };
 
 export const engineering = {
