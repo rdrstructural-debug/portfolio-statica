@@ -65,8 +65,8 @@ export const story = {
   title: "Where I come from.",
   paragraphs: [
     "I lived on a farm in the countryside of Paraná until I was ten. Then my family moved to the city, and I arrived there very scared. I was a shy, quiet child, the kind who prefers not to draw attention.",
+    "I have played sports since I was very young, all kinds of sports. Volleyball became the main one: from age 13 I played competitively, federated (registered with the federation) but never professional, until I was 28. I also played tennis.",
     "Out of that fear, I slowly built a self-defense. I put on a mask to fit in: I became outgoing, entertained people, tried to please everyone and pretended to be someone I was not, for a long time. It worked socially, but it was not me.",
-    "At 13, sport came into my life. I became a competitive volleyball player, federated (registered with the federation) but never professional, and I kept playing until I was 28. I also played tennis. Sport gave me a place where I truly belonged.",
     "Wearing that mask, I ended up entering a university course I did not want. It was not the path I had chosen for myself.",
     "Then I found myself in civil engineering. As a structural designer, my responsibility is to ensure the safety and the logic of every building. I design and detail the “skeleton” of structures (beams, slabs and columns), turning complex mathematical calculations into precise technical drawings so the construction team can build safely.",
     "After graduating and starting my professional life, I reflected and understood that the extroverted character did not represent who I am. Today I am in a very positive phase of self-discovery, accepting my true personality and my natural nuances.",
