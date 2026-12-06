@@ -111,6 +111,18 @@ figcaption,.modules span{display:block;font-size:10px;letter-spacing:.08em;text-
 @media(max-width:700px){.screens{grid-template-columns:1fr}}
 
 .playlist-label{margin:0;padding:18px 0 8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a5e7ff}
+/* Pranchas: grade limpa e alinhada, sem deslocamentos */
+.study-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:0}
+.study-links button{grid-template-columns:1fr;gap:8px;align-content:start;border:1px solid #e3ecff3b;border-radius:4px;padding:22px 20px}
+.study-links button:hover{border-color:#a5e7ff88}
+.study-links button span:last-child{color:#a5e7ff}
+.work-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,3.6vw,52px) clamp(18px,2.4vw,32px);align-items:start;margin-top:clamp(28px,4vw,48px)}
+.work,.work:nth-child(odd),.work:nth-child(even),.work-grid.filtered .work{grid-column:auto;margin-top:0}
+.work-image img{aspect-ratio:1200/750;object-fit:contain;background:#fff}
+.work-title h3{font-size:clamp(18px,1.9vw,27px);line-height:1.1}
+.hint{margin:0 0 22px;font-size:13px;color:var(--quiet)}
+@media(max-width:1000px){.study-links{grid-template-columns:1fr}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work:nth-child(n),.work:nth-child(even),.work:nth-child(odd){margin-top:0}}
+@media(max-width:600px){.work-grid{grid-template-columns:1fr}.work:nth-child(even){margin-top:0}.work-title h3{font-size:clamp(18px,5.4vw,24px)}}
 #copy-status{margin-top:16px;font-size:13px;color:#a5e7ff;min-height:1.2em}
 #intro-fallback{width:min(640px,100%);margin-top:12px;background:#080b15;color:#f0f3fc;border:1px solid #8498ba4a;padding:14px;font:inherit}
 .footer-end span:first-child{white-space:nowrap}
@@ -135,7 +147,7 @@ figcaption,.modules span{display:block;font-size:10px;letter-spacing:.08em;text-
 @media(max-width:700px){
   .work:nth-child(n),.work-grid.filtered .work{grid-column:auto}
   .work:nth-child(odd){margin-top:0}
-  .work:nth-child(even){margin-top:12vw}
+  .work:nth-child(even){margin-top:0}
   .work-grid.filtered .work{margin-top:0}
   .work-title h3{font-size:clamp(15px,4.2vw,22px);line-height:1.1}
   .study-links button{grid-template-columns:1fr;gap:6px}
