@@ -295,7 +295,7 @@ export const hosts = {
     ["Expert", ["Music", "Pet sitting", "Teaching sports"]],
     [
       "Some experience",
-      ["Animal care", "Arts", "Cleaning help", "Writing content", "Meal preparation", "Farming and harvesting", "Gardening", "Construction and repairs", "Housekeeping", "Kitchen helper", "Night shift", "Painting and decoration", "Event and party organization", "Photography", "Reception", "Social media", "Social work", "Teaching languages", "Video production"],
+      ["Animal care", "Arts", "Cleaning help", "Writing content", "Meal preparation", "Farming and harvesting", "Gardening", "Construction and repairs", "Housekeeping", "Kitchen helper", "Night shift", "Painting and decoration", "Event and party organization", "Photography", "Reception", "Social media", "Social work", "Teaching languages", "Video production", "Web development"],
     ],
     ["Want to learn", ["Administration", "Bartending", "Childcare", "Elderly care", "Local guide"]],
   ] as [string, string[]][],
