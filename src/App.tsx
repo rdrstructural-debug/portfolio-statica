@@ -1,6 +1,6 @@
 import { useRef, useState, type ReactNode } from "react";
 import { CursorPersonalizado } from "./components/integra/cursor-de-dois-circulos";
-import { about, captioned, crea, logo, drawings, email, engineering, footer, hosts, intro, life, media, nav, software, story, videos } from "./content";
+import { about, captioned, portrait, crea, logo, drawings, email, engineering, footer, hosts, intro, life, media, nav, software, story, videos } from "./content";
 
 // Layout herdado do prompt do cursor: fundo #0e0e0e, rótulos pequenos espaçados,
 // títulos enormes com tracking apertado e destaque laranja #ff6a3d no hover.
@@ -76,7 +76,7 @@ function Lines({ list }: { list: readonly string[] }) {
 
 function Video({ file, poster, label, autoPlay = false }: { file: string; poster: string; label: string; autoPlay?: boolean }) {
   return (
-    <video key={file} controls autoPlay={autoPlay} preload={autoPlay ? "auto" : "none"} playsInline poster={media(poster)} aria-label={label} className="aspect-video w-full bg-black">
+    <video key={file} controls autoPlay={autoPlay} preload={autoPlay ? "auto" : "none"} playsInline poster={media(poster)} aria-label={label} className={portrait.has(file) ? "mx-auto h-[70vh] max-h-[640px] w-auto max-w-full aspect-[9/16] bg-black" : "aspect-video w-full bg-black"}>
       <source src={media(file)} type="video/mp4" />
       {captioned.has(file) && <track kind="subtitles" srcLang="en" label="English" src={media(file.replace(".mp4", ".en.vtt"))} default />}
     </video>
