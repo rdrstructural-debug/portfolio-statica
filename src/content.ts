@@ -262,7 +262,7 @@ export const software = {
     ["Reinforced concrete · from 3D model to drawings · 1:18", "st-concreto.mp4", "poster-st-concreto.jpg"],
     ["Steel structure and stair · 1:00", "st-metalica-escada.mp4", "poster-st-metalica-escada.jpg"],
     ["Timber design · frame and roof · 0:18", "st-madeira.mp4", "poster-st-madeira.jpg"],
-    ["High-end house · time-lapse of the coordinated MEP installation · 0:19", "st-sobrado-timelapse.mp4", "poster-st-sobrado-timelapse.jpg"],
+    ["Time-lapse of the full coordination of a two-story house, from one of my projects made inside my software · 0:19", "st-sobrado-timelapse.mp4", "poster-st-sobrado-timelapse.jpg"],
     ["STATICA in a short video · 0:20", "st-reel.mp4", "poster-st-reel.jpg"],
   ] as (readonly [string, string, string])[],
   foundations: {
