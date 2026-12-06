@@ -144,6 +144,9 @@ export const life = {
     ["momento-gilmour.jpg", "David Gilmour and a bassist on stage in front of a huge round screen showing South America", "David Gilmour live, in 2015."],
     ["momento-irma.jpg", "Rodolfo with his sister, who is smiling and sticking out her tongue", "With my sister, who lives in the United States. I have not seen her for a long time."],
     ["momento-voluntariado.jpg", "Rodolfo in a blue hoodie and yellow cap sitting beside red earth during volunteer work", "During a volunteer work I was doing."],
+    ["momento-roma.jpg", "Rodolfo and his sister posing in front of the Roman Forum columns in Rome", "With my sister in Rome."],
+    ["momento-rede.jpg", "Two small children in a hammock, the older sister on top and the baby Rodolfo underneath", "My sister and me, very little, in a hammock. She is on top and I am underneath."],
+    ["momento-pai-fazenda.jpg", "Rodolfo’s father sitting on the floor holding his two small children, at the farm", "My father holding my sister and me, at the farm."],
   ] as (readonly string[])[],
   mindNote:
     "I am a very strong enthusiast of psychology, and I read a lot. Carl Gustav Jung is my favorite author: I am a fan of his mysticism, his archetypes and the way he looks at the deepest layers of the human mind. That is why this video is here. It is a study of his analytical psychology, narrated in Portuguese, with English subtitles.",
