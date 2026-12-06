@@ -109,21 +109,29 @@ export const life = {
     ["Social projects", "I contributed to several of my mother’s social projects, photographing activities and helping carry materials."],
     ["Music and the mind", "I play guitar and like reading about psychology, the mind and neurology."],
   ],
+  // [legenda, arquivo de vídeo, pôster]
   groups: [
-    ["The mind", ["Psychology · The mind according to Jung · 6:52"]],
-    ["Music and the stands", ["Music · My guitar · 0:53", "Football · The Grêmio crowd · 0:31", "Football · Me in the stands · 0:19"]],
+    ["The mind", [["Psychology · The mind according to Jung · 6:52", "jung.mp4", "filme-jung.jpg"]]],
+    [
+      "Music and the stands",
+      [
+        ["Music · My guitar · 0:53", "violao.mp4", "poster-violao.jpg"],
+        ["Football · The Grêmio crowd · 0:31", "estadio-torcida.mp4", "poster-estadio-torcida.jpg"],
+        ["Football · Me in the stands · 0:19", "estadio-eu.mp4", "poster-estadio-eu.jpg"],
+      ],
+    ],
     [
       "At the Grêmio Arena",
       [
-        "Grêmio Arena · On the way to the stands · 0:05",
-        "Grêmio Arena · The crowd · 0:07",
-        "Grêmio Arena · Singing with the crowd · 0:12",
-        "Grêmio Arena · Flags in the stands · 0:19",
-        "Grêmio Arena · Statue outside the stadium · 0:40",
-        "Grêmio Arena · The Arena at night · 0:11",
+        ["Grêmio Arena · On the way to the stands · 0:05", "arena-1.mp4", "poster-arena-1.jpg"],
+        ["Grêmio Arena · The crowd · 0:07", "arena-2.mp4", "poster-arena-2.jpg"],
+        ["Grêmio Arena · Singing with the crowd · 0:12", "arena-3.mp4", "poster-arena-3.jpg"],
+        ["Grêmio Arena · Flags in the stands · 0:19", "arena-4.mp4", "poster-arena-4.jpg"],
+        ["Grêmio Arena · Statue outside the stadium · 0:40", "arena-5.mp4", "poster-arena-5.jpg"],
+        ["Grêmio Arena · The Arena at night · 0:11", "arena-6.mp4", "poster-arena-6.jpg"],
       ],
     ],
-  ] as [string, string[]][],
+  ] as [string, (readonly [string, string, string])[]][],
   youtubeTitle: "The crowd, on YouTube",
   youtube: [
     ["Te dou a vida: Grêmio vs Atlético-MG, Copa do Brasil 26 · video by Richard Ducker", "https://www.youtube.com/watch?v=H2CXgEYBuy8"],
@@ -201,7 +209,15 @@ export const software = {
     ["tela-conf-pilar.png", "Column check: loads and second-order effects"],
   ],
   atWorkTitle: "The software at work",
-  atWork: ["Reinforced concrete · from 3D model to drawings · 1:18", "Steel structure and stair · 1:00", "Bracing and roof · 0:22", "Timber design · frame and roof · 0:18", "Steel connections · 0:14", "STATICA in a short video · 0:20"],
+  // [legenda, arquivo de vídeo, pôster]
+  atWork: [
+    ["Reinforced concrete · from 3D model to drawings · 1:18", "st-concreto.mp4", "poster-st-concreto.jpg"],
+    ["Steel structure and stair · 1:00", "st-metalica-escada.mp4", "poster-st-metalica-escada.jpg"],
+    ["Bracing and roof · 0:22", "st-metalica-cobertura.mp4", "poster-st-metalica-cobertura.jpg"],
+    ["Timber design · frame and roof · 0:18", "st-madeira.mp4", "poster-st-madeira.jpg"],
+    ["Steel connections · 0:14", "st-metalica-ligacoes.mp4", "poster-st-metalica-ligacoes.jpg"],
+    ["STATICA in a short video · 0:20", "st-reel.mp4", "poster-st-reel.jpg"],
+  ] as (readonly [string, string, string])[],
   foundations: {
     title: "STATICA Foundations, also made by me",
     text: "Another piece of software produced by me. It designs foundations from the load plan, SPT soundings and load tests, with capacity, sizing, retaining and A1 drawing sheets.",
@@ -224,24 +240,24 @@ export const software = {
 export const videos = {
   title: "Still Standing.",
   lead: "My videos from the series Ainda de Pé (“Still Standing”), about structures, architecture and construction, along with demos of my software. The videos are narrated in Portuguese.",
-  featured: ["Architecture", "Architecture and structure", "How structural decisions shape architectural space."],
   seriesTitle: "Ainda de Pé series",
+  // [categoria, título, duração, arquivo de vídeo, pôster, descrição]
   series: [
-    ["Architecture", "Architecture and structure", "7:30"],
-    ["Structures", "MASP: the load path", "1:00"],
-    ["Structures", "Shanghai Tower: structural modeling", "0:41"],
-    ["Construction", "Modern masonry design", "8:22"],
-    ["Construction", "Structural masonry", "8:48"],
-    ["Design", "Structural design", "8:19"],
-    ["Design", "Structural design roadmap", "7:49"],
-    ["Software", "Mastering CAD/TQS", "7:45"],
-  ],
+    ["Architecture", "Architecture and structure", "7:30", "arquitetura.mp4", "filme-arquitetura.jpg", "How structural decisions shape architectural space."],
+    ["Structures", "MASP: the load path", "1:00", "masp.mp4", "poster-masp.jpg", "Conceptual diagrams of the MASP structure: free span, prestressing, hangers and the load path."],
+    ["Structures", "Shanghai Tower: structural modeling", "0:41", "shanghai.mp4", "poster-shanghai.jpg", "3D structural modeling of the Shanghai Tower, from the core to the outer structure."],
+    ["Construction", "Modern masonry design", "8:22", "alvenaria.mp4", "filme-alvenaria.jpg", "A look at modulation, masonry and the possibilities of this building system."],
+    ["Construction", "Structural masonry", "8:48", "alvenaria-estrutural.mp4", "poster-alvenaria-estrutural.jpg", "A presentation on structural masonry."],
+    ["Design", "Structural design", "8:19", "projeto-estrutural.mp4", "poster-projeto-estrutural.jpg", "A presentation on structural design."],
+    ["Design", "Structural design roadmap", "7:49", "roteiro-projeto.mp4", "poster-roteiro-projeto.jpg", "The stages of a structural design project."],
+    ["Software", "Mastering CAD/TQS", "7:45", "cad-tqs.mp4", "poster-cad-tqs.jpg", "A presentation on working with CAD/TQS."],
+  ] as (readonly string[])[],
   staticaTitle: "STATICA and engineering",
   statica: [
-    ["Structural modeling", "Steel and timber structures in STATICA", "0:16"],
-    ["Structural engineering", "Structural engineering: the load path", "1:31"],
-    ["Structures", "Where loads come from", "0:39"],
-  ],
+    ["Structural modeling", "Steel and timber structures in STATICA", "0:16", "statica-steel-timber.mp4", "statica-steel-timber-poster.webp", "Silent demonstration of a steel truss roof and its color-coded analysis results, followed by a timber frame in 2D and 3D."],
+    ["Structural engineering", "Structural engineering: the load path", "1:31", "structural-analysis.mp4", "structural-analysis-poster.webp", "Animation about the load path, internal forces and stability of a structure."],
+    ["Structures", "Where loads come from", "0:39", "cargas.mp4", "poster-cargas.jpg", "Permanent and variable loads acting on a building."],
+  ] as (readonly string[])[],
   caption: ["aindadepee.jpg", "Ainda de Pé · my video series"],
 };
 

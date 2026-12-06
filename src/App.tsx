@@ -71,8 +71,52 @@ function Lines({ list }: { list: readonly string[] }) {
   );
 }
 
+function Video({ file, poster, label }: { file: string; poster: string; label: string }) {
+  return (
+    <video key={file} controls preload="none" playsInline poster={media(poster)} aria-label={label} className="aspect-video w-full bg-black">
+      <source src={media(file)} type="video/mp4" />
+    </video>
+  );
+}
+
+function Clips({ list }: { list: readonly (readonly [string, string, string])[] }) {
+  return (
+    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {list.map(([cap, file, poster]) => (
+        <figure key={file} className="flex flex-col gap-2">
+          <Video file={file} poster={poster} label={cap} />
+          <figcaption className="text-sm text-white/70">{cap}</figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
+function FilmList({ title, list, current, onPick }: { title: string; list: readonly (readonly string[])[]; current: string; onPick: (f: readonly string[]) => void }) {
+  return (
+    <>
+      <h3 className={H3}>{title}</h3>
+      <ul className="flex flex-col">
+        {list.map((f) => (
+          <li key={f[3]} className="border-b border-white/10">
+            <button type="button" onClick={() => onPick(f)} className={`flex w-full items-center gap-4 py-3 text-left transition-colors hover:text-[#ff6a3d] ${current === f[3] ? "text-[#ff6a3d]" : ""}`}>
+              <img src={media(f[4])} alt="" loading="lazy" className="hidden aspect-video w-32 bg-white/5 object-cover sm:block" />
+              <span className="flex-1">
+                <span className={`${LABEL} mr-4`}>{f[0]}</span>
+                {f[1]}
+              </span>
+              <span className="text-white/50">{f[2]}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
 export default function App() {
   const [filter, setFilter] = useState("All");
+  const [film, setFilm] = useState<readonly string[]>(videos.series[0]);
   const filterKey: Record<string, string> = {
     Concrete: "Reinforced concrete",
     Steel: "Steel structure",
@@ -156,7 +200,7 @@ export default function App() {
           {life.groups.map(([t, l]) => (
             <div key={t} className="flex flex-col gap-4">
               <h3 className={H3}>{t}</h3>
-              <Lines list={l} />
+              <Clips list={l} />
             </div>
           ))}
           <h3 className={H3}>{life.youtubeTitle}</h3>
@@ -204,7 +248,7 @@ export default function App() {
           <p className={LABEL}>{drawings.note}</p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {items.map(([f, t, cat], i) => (
-              <a key={f} href={media(f)} target="_blank" rel="noreferrer" className="group flex flex-col gap-3">
+              <a key={f} href={media(f.replace(".webp", "-detalhe.webp"))} target="_blank" rel="noreferrer" className="group flex flex-col gap-3">
                 <img src={media(f)} alt={t} loading="lazy" className="aspect-[4/3] w-full bg-white/5 object-cover" />
                 <span className={LABEL}>{String(i + 1).padStart(2, "0")} · {cat}</span>
                 <span className="text-xl font-semibold tracking-[-0.02em] group-hover:text-[#ff6a3d]">{t}</span>
@@ -236,7 +280,7 @@ export default function App() {
             ))}
           </div>
           <h3 className={H3}>{software.atWorkTitle}</h3>
-          <Lines list={software.atWork} />
+          <Clips list={software.atWork} />
           <h3 className={H3}>{software.foundations.title}</h3>
           <p className={BODY}>{software.foundations.text}</p>
           <Photos list={software.foundations.pics} />
@@ -248,29 +292,14 @@ export default function App() {
         {/* Videos */}
         <Section id="videos" label="06 / Audiovisual collection · videos 01—11" title={videos.title}>
           <p className={BODY}>{videos.lead}</p>
-          <div className="flex flex-col gap-2">
-            <span className={LABEL}>{videos.featured[0]}</span>
-            <h3 className={H3}>{videos.featured[1]}</h3>
-            <p className="text-white/70">{videos.featured[2]}</p>
+          <div className="flex max-w-4xl flex-col gap-3">
+            <span className={LABEL}>{film[0]}</span>
+            <h3 className={H3}>{film[1]}</h3>
+            <Video file={film[3]} poster={film[4]} label={film[1]} />
+            <p className="text-white/70">{film[5]}</p>
           </div>
-          <h3 className={H3}>{videos.seriesTitle}</h3>
-          <ul className="flex flex-col">
-            {videos.series.map(([cat, t, d]) => (
-              <li key={t} className="flex items-baseline justify-between gap-4 border-b border-white/10 py-3">
-                <span><span className={`${LABEL} mr-4`}>{cat}</span>{t}</span>
-                <span className="text-white/50">{d}</span>
-              </li>
-            ))}
-          </ul>
-          <h3 className={H3}>{videos.staticaTitle}</h3>
-          <ul className="flex flex-col">
-            {videos.statica.map(([cat, t, d]) => (
-              <li key={t} className="flex items-baseline justify-between gap-4 border-b border-white/10 py-3">
-                <span><span className={`${LABEL} mr-4`}>{cat}</span>{t}</span>
-                <span className="text-white/50">{d}</span>
-              </li>
-            ))}
-          </ul>
+          <FilmList title={videos.seriesTitle} list={videos.series} current={film[3]} onPick={setFilm} />
+          <FilmList title={videos.staticaTitle} list={videos.statica} current={film[3]} onPick={setFilm} />
           <Photos list={[videos.caption]} cols="max-w-xl" />
           <p className={LABEL}>{videos.caption[1]}</p>
         </Section>
