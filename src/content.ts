@@ -248,6 +248,12 @@ export const software = {
     ["tela-reservatorio.webp", "Retaining structures: buried tank and reinforcement"],
     ["tela-conf-viga.png", "Beam check: loads, moment and shear"],
     ["tela-conf-pilar.png", "Column check: loads and second-order effects"],
+    ["tela-modelador-concreto.webp", "Reinforced concrete: 15-story building, plan and 3D model side by side"],
+    ["tela-detalhamento-viga.webp", "Beam detailing: drawing, 3D rebar and bar schedule"],
+    ["tela-mista-nucleo.webp", "Mixed structure: steel frame around a rigid concrete core"],
+    ["tela-fundacoes.webp", "Foundations: soil borings, pile layout and 3D view"],
+    ["tela-compatibilizacao-3d.webp", "Coordination: 3D clash detection between plumbing, electrical and architecture"],
+    ["tela-eletrica-planta.webp", "Electrical design: lighting and circuit plan with a 3D view of the house"],
   ],
   atWorkTitle: "The software at work",
   // [legenda, arquivo de vídeo, pôster]
