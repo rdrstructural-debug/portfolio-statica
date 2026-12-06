@@ -281,28 +281,31 @@ export const videos = {
 };
 
 export const hosts = {
-  kicker: "For Worldpackers hosts",
-  title: "How I can help.",
-  lead: "I lived on a farm at ten and I adapt to every kind of practical, everyday work. When I am welcomed into your home or your project, I can help wherever needed and follow the routine of the household or the team.",
+  kicker: "Worldpackers host",
+  title: "Hosting volunteers.",
+  lead: "My goal is to become a Worldpackers host and work with volunteering. I want to welcome volunteers into real, practical projects, share what I know from civil engineering, construction and sport, and learn from people who come from other places.",
   cards: [
-    ["Practical, everyday work", "Helping with day-to-day tasks, with measurements, organizing materials and maintenance agreed with the team."],
-    ["Drawings and documentation", "Preparing sketches, recording measurements and organizing the information the team needs for the next stages."],
-    ["Photography and video", "Photographing activities and editing short videos to show the team’s work."],
+    ["Hands-on projects", "Volunteers can take part in everyday practical work: measurements, organizing materials, maintenance and small construction or renovation tasks, always with clear guidance."],
+    ["Learning engineering and construction", "I can explain, in an accessible way, how a building works: drawings, measurements, structures and how a project goes from paper to site. I have taught and mentored students and professionals."],
+    ["Sport and community", "Sport and community life are part of who I am: volleyball and futsal with kids, beach tennis, pickleball and my mother’s social projects. Volunteers are welcome to join in."],
+    ["Language, photo and video", "Practice English or Portuguese, and help document the project with photos and short videos, which I also edit and enjoy sharing."],
   ],
   profile: {
-    heading: "Profile for Worldpackers hosts",
+    heading: "Profile of the host",
     name: "Rodolfo Scalone Bordin",
     sub: "Civil engineer · Paraná, Brazil",
     sections: [
+      ["Why I want to host", "I lived on a farm at ten, I work in structural engineering and I learned to teach through sport. Hosting volunteers is a way to bring all of this together: share knowledge, welcome people and build something useful with them."],
       ["Education and experience", "Civil engineer specialized in structural calculation and design, with experience in electrical and plumbing installations, construction execution and project management. My postgraduate training covers construction execution, reinforced concrete and foundations."],
       ["Own software", "I developed STATICA Structure, software of my own authorship with modules for reinforced concrete, steel, timber, steel frame, structural masonry, retaining structures, foundations, decks, mixed structures and checking. I also made STATICA Foundations and STATICA Modeler."],
       ["Sport and community", "I played competitive volleyball for 15 years as a registered athlete. In my mother’s social projects, I helped with photography and transporting materials. I lived on a farm at ten and feel at ease with practical work and varied routines."],
       ["Languages", "Portuguese. Almost fluent English (not total yet), with ongoing study of technical English to reach fluency."],
     ] as [string, string][],
     contribute: [
-      "Support day-to-day tasks, take measurements, organize materials and help with maintenance agreed with the team.",
-      "Prepare sketches, organize documentation and record the progress of the work.",
-      "Photograph activities, edit short videos and help transport materials.",
+      "Take part in everyday practical tasks, take measurements, organize materials and help with maintenance, with clear guidance.",
+      "Learn the basics of drawings, measurements and how construction works.",
+      "Join sport activities and community projects.",
+      "Practice English or Portuguese, and help document the project with photos and short videos.",
     ],
   },
 };
