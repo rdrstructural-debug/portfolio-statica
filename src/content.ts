@@ -5,11 +5,9 @@ export const media = (f: string) => M + f;
 // Vídeos com legenda em inglês (arquivo <nome>.en.vtt ao lado do .mp4).
 export const captioned = new Set<string>([
   "cargas.mp4",
-  "roteiro-projeto.mp4",
   "projeto-estrutural.mp4",
   "arquitetura.mp4",
   "cad-tqs.mp4",
-  "alvenaria.mp4",
   "alvenaria-estrutural.mp4",
   "jung.mp4",
 ]);
@@ -257,12 +255,8 @@ export const videos = {
   // [categoria, título, duração, arquivo de vídeo, pôster, descrição]
   series: [
     ["Architecture", "Architecture and structure", "7:30", "arquitetura.mp4", "filme-arquitetura.jpg", "How structural decisions shape architectural space."],
-    ["Structures", "MASP: the load path", "1:00", "masp.mp4", "poster-masp.jpg", "Conceptual diagrams of the MASP structure: free span, prestressing, hangers and the load path."],
-    ["Structures", "Shanghai Tower: structural modeling", "0:41", "shanghai.mp4", "poster-shanghai.jpg", "3D structural modeling of the Shanghai Tower, from the core to the outer structure."],
-    ["Construction", "Modern masonry design", "8:22", "alvenaria.mp4", "filme-alvenaria.jpg", "A look at modulation, masonry and the possibilities of this building system."],
     ["Construction", "Structural masonry", "8:48", "alvenaria-estrutural.mp4", "poster-alvenaria-estrutural.jpg", "A presentation on structural masonry."],
     ["Design", "Structural design", "8:19", "projeto-estrutural.mp4", "poster-projeto-estrutural.jpg", "A presentation on structural design."],
-    ["Design", "Structural design roadmap", "7:49", "roteiro-projeto.mp4", "poster-roteiro-projeto.jpg", "The stages of a structural design project."],
     ["Software", "Mastering CAD/TQS", "7:45", "cad-tqs.mp4", "poster-cad-tqs.jpg", "A presentation on working with CAD/TQS."],
   ] as (readonly string[])[],
   staticaTitle: "STATICA and engineering",
