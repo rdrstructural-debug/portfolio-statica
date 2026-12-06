@@ -23,7 +23,7 @@ export const nav = [
   ["Drawings", "pranchas"],
   ["Software", "software"],
   ["Videos", "videos"],
-  ["Hosts", "anfitrioes"],
+  ["Worldpackers", "anfitrioes"],
 ] as const;
 
 export const intro = {
@@ -303,7 +303,7 @@ export const hosts = {
   ] as [string, string[]][],
   photo: ["tenda.png", "Rodolfo next to a blue tent in the mountains, above a sea of clouds", "Camping above the clouds"],
   profile: {
-    heading: "Profile for Worldpackers hosts",
+    heading: "Traveler profile, for Worldpackers hosts",
     name: "Rodolfo Scalone Bordin",
     sub: "Civil engineer · Paraná, Brazil",
     sections: [
