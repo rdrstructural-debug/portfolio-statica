@@ -3,13 +3,6 @@ const M = `${import.meta.env.BASE_URL}media/`;
 export const media = (f: string) => M + f;
 
 // Vídeos com legenda em inglês (arquivo <nome>.en.vtt ao lado do .mp4).
-// vídeos gravados na vertical (celular): o player usa moldura em pé
-export const portrait = new Set<string>([
-  "violao.mp4", "violao-4.mp4", "violao-5.mp4", "estadio-torcida.mp4", "estadio-eu.mp4", "estadio-2.mp4",
-  "torcida-2.mp4", "torcida-3.mp4", "torcida-4.mp4", "mesa-pingpong.mp4", "structural-analysis.mp4",
-  "st-madeira.mp4", "st-metalica-cobertura.mp4", "st-metalica-escada.mp4", "st-metalica-ligacoes.mp4", "st-reel.mp4",
-]);
-
 export const captioned = new Set<string>([
   "cargas.mp4",
   "projeto-estrutural.mp4",
