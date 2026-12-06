@@ -30,13 +30,13 @@ export const intro = {
   kicker: "This page is about my whole life, with the goal of volunteering abroad with Worldpackers:",
   lead: "Engineering, volleyball, family, music and social projects.",
   tags: ["Engineering", "Sport", "Music", "Community"],
-  title: ["Rodolfo Bordin.", "Far beyond engineering."],
+  title: ["Rodolfo Scalone Bordin.", "Far beyond engineering."],
 };
 
 export const about = {
   place: "Paraná, BR",
   hello: "Hello.",
-  line1: "I am Rodolfo Bordin.",
+  line1: "I am Rodolfo Scalone Bordin.",
   line2: "A civil engineer, and my life doesn’t stop there.",
   paragraphs: [
     "I am a civil engineer specialized in structural analysis and design. I have worked on many structural, electrical and plumbing projects, and I have hands-on experience in building construction.",
