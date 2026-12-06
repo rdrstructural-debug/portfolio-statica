@@ -132,6 +132,8 @@ export const life = {
     ["Social projects", "I contributed to several of my mother’s social projects, photographing activities and helping carry materials."],
     ["Music and the mind", "I play guitar and like reading about psychology, the mind and neurology."],
   ],
+  mindNote:
+    "I am a very strong enthusiast of psychology, and I read a lot. Carl Gustav Jung is my favorite author: I am a fan of his mysticism, his archetypes and the way he looks at the deepest layers of the human mind. That is why this video is here. It is a study of his analytical psychology, narrated in Portuguese, with English subtitles.",
   // [legenda, arquivo de vídeo, pôster]
   groups: [
     ["The mind", [["Psychology · The mind according to Jung · 6:52", "jung.mp4", "filme-jung.jpg"]]],

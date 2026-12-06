@@ -226,6 +226,7 @@ export default function App() {
           {life.groups.map(([t, l]) => (
             <div key={t} className="flex flex-col gap-4">
               <h3 className={H3}>{t}</h3>
+              {t === "The mind" && <p className={BODY}>{life.mindNote}</p>}
               <Clips list={l} />
             </div>
           ))}
