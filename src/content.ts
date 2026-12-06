@@ -1,0 +1,281 @@
+// Conteúdo do portfólio (texto original, em inglês), separado do layout.
+const M = `${import.meta.env.BASE_URL}media/`;
+export const media = (f: string) => M + f;
+
+export const email = "rdrstructural@gmail.com";
+export const crea = "CREA PR-194341/D";
+
+export const nav = [
+  ["About", "sobre"],
+  ["My life", "vida"],
+  ["Engineering", "engenharia"],
+  ["Drawings", "pranchas"],
+  ["Software", "software"],
+  ["Videos", "videos"],
+  ["Hosts", "anfitrioes"],
+] as const;
+
+export const intro = {
+  kicker: "This page is about my whole life:",
+  lead: "Engineering, volleyball, family, music and social projects.",
+  tags: ["Engineering", "Sport", "Music", "Community"],
+  title: ["Rodolfo Bordin.", "Far beyond engineering."],
+};
+
+export const about = {
+  place: "Paraná, BR",
+  hello: "Hello.",
+  line1: "I am Rodolfo Bordin.",
+  line2: "A civil engineer, and my life doesn’t stop there.",
+  paragraphs: [
+    "I am a civil engineer specialized in structural analysis and design. I have worked on many structural, electrical and plumbing projects, and I have hands-on experience in building construction.",
+    "My postgraduate training covers construction management, reinforced concrete structures and foundations. I also have training in project management, and my English is almost fluent: not total yet, and I keep studying technical English to reach full fluency.",
+    "I am also in the final stage of the Italian citizenship process. My hearing in Venice was already scheduled, and the process stalled around the time Donald Trump took office.",
+    "STATICA is my logo: the personal brand I sign my projects and software with. It is not a company.",
+  ],
+};
+
+export const story = {
+  title: "Where I come from.",
+  paragraphs: [
+    "Looking back, I realize I was a very shy and quiet child, the kind who prefers not to draw attention. I usually just followed the group and never tried to stand out. But in my teens and at university, I understood that I needed to learn to engage more with the world. That was when, almost by instinct, I built a social defense mechanism: I became much more outgoing, started entertaining people and tried to please everyone so I could make friends easily.",
+    "That behavior worked well for a while and helped me move through the social scene of that phase. After I graduated and started my professional life, I reflected and realized that the very extroverted character did not fully represent who I am. Today I am in a very positive phase of self-discovery, accepting my true personality and my natural nuances.",
+    "Professionally, I found my path in civil engineering. As a structural designer, my responsibility is to ensure the safety and the logic of every building. I design and detail the “skeleton” of structures (beams, slabs and columns), turning complex mathematical calculations into precise technical drawings so the construction team can build safely.",
+    "Beyond engineering, sport is a big part of my life. I was a competitive volleyball player from age 13 to 28 and, although I play less today, I still love being on the court. I have always been very active: I played tennis, and today I play beach tennis and pickleball. That sporting background also reached teaching. Influenced by my mother, who runs a gym with programs for children, I had the opportunity to teach volleyball and futsal to kids. Being in that environment gives me a true sense of purpose. I feel my story combines the simplicity of growing up on a farm, the precision of structural engineering and the energy of sport.",
+  ],
+  photos1: [
+    ["foto-15.png", "Youth volleyball team in white jerseys posing in an indoor court"],
+    ["foto-24.png", "Volleyball team in blue jerseys posing on a court"],
+    ["foto-16.png", "University team in green jerseys posing on a court"],
+  ],
+  experienceTitle: "My experience",
+  experience: [
+    ["Education and sport", "My teaching experience started early, at my family’s gym. As a coach of children’s volleyball and futsal, I learned a lot about relationships, patience and how to explain concepts in an accessible way."],
+    ["Lessons and mentoring", "After graduating in Civil Engineering, I began giving private lessons in physics and structural design, helping students and professionals understand the practical logic behind engineering."],
+    ["Construction and renovations", "In construction, I worked on large-scale builds, including residential and commercial buildings, as well as complex renovations such as bank branches. In these projects, precision and strict deadlines are essential."],
+    ["Public projects", "I have also worked with public tenders, managing projects of social and urban impact, such as building and revitalizing public squares for local communities."],
+  ],
+  travelTitle: "Travel experiences",
+  travel: [
+    "My travels and experiences outside my hometown include international tourism, moves because of my career and living abroad. At 15, I took a memorable trip through Europe: Switzerland, London, Liverpool, Venice, Florence, Rome and Berlin. The demands of engineering also took me to live and work in several Brazilian cities, such as Porto Alegre, Campo Grande, Itajaí, Tijucas do Sul and Curitiba. I also lived for a while in the United States, where my sister lives, and worked building wooden decks and pergolas alongside my brother-in-law, which added practical, international experience to my background. Getting to know a piece of each culture I met, in the great European capitals at 15, in the different regions of Brazil where I put down roots to work, or in the intense immersion in the United States, was one of the biggest boosts to my personal and professional growth.",
+    "Leaving the countryside of Paraná to broaden my horizons showed me that the world is immense and full of countless ways of seeing life. Every city I lived in, dealing with the pace of large construction projects in Porto Alegre, Campo Grande, Itajaí, Tijucas do Sul and Curitiba, or building wooden structures with my brother-in-law in the United States, demanded a huge capacity for adaptation from me. I learned that every place has its own rhythm, its unwritten rules and its own soul.",
+    "That cultural immersion burst my bubbles and shaped how I see people and society. I came to understand that the diversity of thoughts and customs enriches any path in life. Whether spending time with children on the courts, talking with workers and clients on complex building sites, or seeking self-knowledge in adult life, that background gave me mental flexibility, empathy and a much more attentive ear for understanding others. In the end, every piece of culture I absorbed became part of who I am today, stitching my roots on the farm together with the versatility of someone who learned to get by anywhere in the world.",
+  ],
+  photos2: [
+    ["foto-17.png", "Rodolfo and a friend walking along a street in Berlin in winter"],
+    ["foto-13.png", "Rodolfo sitting on train tracks with forested hills behind him"],
+  ],
+  volunteerTitle: "Volunteering",
+  volunteer1:
+    "My path is intertwined with a strong sense of volunteering and social responsibility, which has always been present, even before I fully realized the impact of those actions. My first experiences came from home, accompanying and helping my father in his work as a physical education teacher, where I learned early the value of sharing knowledge and supporting the development of others. That vocation for sport and teaching stayed with me, and I kept living it by teaching volleyball in my town, encouraging sport and community integration.",
+  photo3: ["foto-25.png", "Rodolfo with a group of women on a beach volleyball court"],
+  volunteer2: [
+    "At university, I took that commitment into engineering through a very special social program in which we built houses for low-income families using recycled materials. There I could combine the technique of my training with the desire to transform realities, seeing up close how engineering can be a powerful tool for social justice. These experiences, from helping in my father’s classes to community building, formed the basis of my interest in volunteering. They showed me that putting knowledge at the service of others is not just an act of giving, but an exchange that teaches us about empathy, resilience and, above all, about the positive impact we can have when we dedicate our time to doing something good.",
+    "Faced with that emptiness, do I complain? No. And what is it, after all? There are people who don’t even have the chance to look around, because they need protection from war, they need food. They have no time for that, and a moment, a small piece of happiness, is the greatest gift they receive.",
+  ],
+  seekTitle: "What I seek",
+  seek1: [
+    "Even with everything I have told, all the knowledge I have, the sports I have played, the volunteering I have done and everything I have lived, I still feel I haven’t done much with my life. I am 32, and there is an emptiness in me that I am always trying to understand. Every now and then, like a star that suddenly appears, a voice tells me that maybe I don’t need to follow the path of being very successful like the rest of my family, and that instead I could live the things that give me moments of real happiness: helping people, making a difference in the world even when humanity seems to be falling apart every minute, putting a smile on someone’s face or helping feed those who are hungry.",
+    "That makes me set aside a little of the vanity I have always had. I won’t lie: I am vain, I like looking good and dressing the way I want, but I realized that was never the path to happiness. Happiness also doesn’t have to be a total, constant state of perfection. I think the existential emptiness I feel may be pointing toward helping others, exchanging cultures, living experiences I never had the chance to live and connecting with real, genuine people, because today the world has become too automatic and fake.",
+    "When I look for the origin of this desire, I go back to the farm where I lived at ten. It was there, in the countryside of Paraná, that I learned early what a simple, practical life is: following the routine of the place, helping with what needed to be done and valuing what you have. That simplicity never left me. Because of it, I feel at ease with practical work, with simple people and with any new routine, and I adapt easily wherever I am welcomed.",
+  ],
+  photos4: [
+    ["foto-18.png", "Rodolfo sitting on a rock looking over a huge valley"],
+    ["foto-23.png", "Rodolfo sitting on top of a hill with the mountain range behind him"],
+  ],
+  seek2:
+    "That is why what I want now is very concrete. I want to get to know new cultures and new people, to understand up close how each one lives, what they eat, what they celebrate and how they see the world. I want to be welcomed, sit at the table, hear stories and learn from those who think differently from me. In my travels and in the cities where I lived, I saw that each place has its own rhythm and soul, and I feel I have still seen very little.",
+  photos5: [
+    ["foto-14.png", "Rodolfo and friends sitting together on a rock at the top of a mountain range"],
+    ["foto-19.png", "Group climbing a tight forest trail with camping backpacks"],
+    ["foto-22.png", "Rodolfo and a friend with arms open on the summit, mountains behind them"],
+  ],
+  seek3:
+    "I also want to work, in any way and on any task. I can help on a building site, with maintenance and with keeping the house organized, take measurements and make sketches, carry materials, take photos, edit videos, teach what I know and learn what I don’t. I don’t seek status or comfort: I seek to be useful. For me, work is the best way to repay those who open their door to me, and it is in work that I feel whole.",
+  photo6: ["foto-20.png", "Silhouette of Rodolfo photographing the sunset above the clouds"],
+  seek4:
+    "If I can leave something behind wherever I pass, I want it to be something good: a solid structure, a more organized home, a conversation that did someone good, a smile, a shared meal. After years of drawing the skeleton of buildings, I also want to dedicate myself to what supports people. I am open, with time, willingness and a desire to learn. If you believe I can help, it will be a pleasure to be welcomed.",
+  photos7: [
+    ["foto-12.png", "Rodolfo with arms open on top of a mountain, clouds behind him"],
+    ["foto-21.png", "Rodolfo smiling with his dog"],
+  ],
+};
+
+export const life = {
+  title: "A whole life.",
+  lead: "Engineering is one part. Volleyball, my family’s link with physical education, social projects and music also tell who I am.",
+  cards: [
+    ["15 years of competitive volleyball", "I played competitive volleyball as a registered athlete from age 13 to 28. Physical education is part of the training of my father, my mother and my sister. My mother runs a gym, and my sister has taught volleyball and guitar."],
+    ["Social projects", "I contributed to several of my mother’s social projects, photographing activities and helping carry materials."],
+    ["Music and the mind", "I play guitar and like reading about psychology, the mind and neurology."],
+  ],
+  groups: [
+    ["The mind", ["Psychology · The mind according to Jung · 6:52"]],
+    ["Music and the stands", ["Music · My guitar · 0:53", "Football · The Grêmio crowd · 0:31", "Football · Me in the stands · 0:19"]],
+    [
+      "At the Grêmio Arena",
+      [
+        "Grêmio Arena · On the way to the stands · 0:05",
+        "Grêmio Arena · The crowd · 0:07",
+        "Grêmio Arena · Singing with the crowd · 0:12",
+        "Grêmio Arena · Flags in the stands · 0:19",
+        "Grêmio Arena · Statue outside the stadium · 0:40",
+        "Grêmio Arena · The Arena at night · 0:11",
+      ],
+    ],
+  ] as [string, string[]][],
+  youtubeTitle: "The crowd, on YouTube",
+  youtube: [
+    ["Te dou a vida: Grêmio vs Atlético-MG, Copa do Brasil 26 · video by Richard Ducker", "https://www.youtube.com/watch?v=H2CXgEYBuy8"],
+    ["Grêmio crowd show in the match against Mirassol · video by Richard Ducker", "https://www.youtube.com/watch?v=r3_jwsP1XYw"],
+  ],
+};
+
+export const engineering = {
+  title: "Civil engineering.",
+  lead: "My work covers structural calculation, complementary projects and construction execution.",
+  services: [
+    ["Structural design", "I analyze structures and prepare calculations and drawings in concrete, steel and structural masonry."],
+    ["Foundations", "I study foundation solutions and detail elements such as isolated footings."],
+    ["Electrical design", "I develop electrical designs as part of a building’s complementary projects."],
+    ["Plumbing design", "I prepare drawings for building water and sewage installations."],
+    ["Construction execution", "I work on site and connect design decisions to the stages of execution."],
+    ["Project management", "I help organize scope, drawings and the information teams need to carry out the work."],
+  ],
+  expTitle: "Experience in construction and renovations.",
+  exp: [
+    ["Site coordination", "I supervised crews and services, followed the production of asphalt mix and coordinated the logistics of machinery and teams."],
+    ["Renovation coordination", "I organized schedules, handled the purchase of materials and coordinated service providers."],
+    ["Fieldwork in the United States", "I worked as a construction helper in masonry, general plumbing, decks and pergolas."],
+  ],
+  illustration: ["hero.webp", "STATICA · Conceptual illustration"],
+};
+
+export const drawings = {
+  title: "Drawings and studies.",
+  lead: "See how plans, sections and models help explain different building systems.",
+  selected: [
+    ["Reinforced concrete", "Seven-story building"],
+    ["Steel structure", "Steel portal frame"],
+    ["Plumbing design", "Residential sanitary sewer"],
+  ],
+  filters: ["All", "Concrete", "Steel", "Masonry", "Drywall renovation", "Foundations", "Plumbing", "Fire safety", "Assessment"],
+  note: "Click a drawing to open the full image and zoom in.",
+  items: [
+    ["edificio.webp", "Seven-story building", "Reinforced concrete"],
+    ["framing.webp", "Commercial renovation", "Drywall framing"],
+    ["aco.webp", "Steel portal frame", "Steel structure"],
+    ["alvenaria.webp", "Modulation and modeling", "Structural masonry"],
+    ["concreto.webp", "Shallow foundations", "Foundations"],
+    ["piles.webp", "Pile layout", "Foundations"],
+    ["plumbing.webp", "Residential sanitary sewer", "Plumbing design"],
+    ["fire-safety.webp", "Exit and emergency lighting", "Fire safety"],
+    ["structural-assessment.webp", "Inspection report sample", "Structural assessment"],
+  ],
+};
+
+export const software = {
+  title: "STATICA Structure.",
+  lead1: "I made it myself. STATICA Structure is software produced by me, Rodolfo Scalone Bordin.",
+  lead2:
+    "It has modules for reinforced concrete, steel, timber, steel frame, structural masonry, retaining structures, foundations, decks, mixed structures and checking. Follow a reinforced concrete example from the plan and 3D model to internal force diagrams, rebar detailing and drawing sheets.",
+  main: ["software.webp", "Beam detailing in STATICA Structure"],
+  modulePics: [
+    ["module-concrete.jpg", "Reinforced concrete modeling"],
+    ["module-steel.jpg", "Steel frame analysis"],
+    ["module-foundations.jpg", "Pile cap detailing"],
+  ],
+  modulesTitle: "The modules of my software",
+  modules: ["Reinforced concrete", "Steel", "Timber", "Steel frame (LSF)", "Structural masonry", "Retaining walls and tanks", "Foundations", "Deck", "Mixed structures", "Checking"],
+  screensTitle: "Screens of my software",
+  screens: [
+    ["tela-concreto.webp", "Reinforced concrete: house with cantilevers, 3D model and piles"],
+    ["tela-steel-frame.webp", "Steel frame (LSF): plan and 3D structure"],
+    ["tela-alvenaria.webp", "Structural masonry: block family and four-story building"],
+    ["tela-madeira-trelica.webp", "Timber: roof truss generated in 3D"],
+    ["tela-madeira-estabilidade.webp", "Timber: global stability per NBR 7190"],
+    ["tela-aco-arco.webp", "Steel: generation of a full arch structure"],
+    ["tela-aco-deformada.webp", "Steel: deformed shape and displacements in 3D"],
+    ["tela-reservatorio.webp", "Retaining structures: buried tank and reinforcement"],
+    ["tela-conf-viga.png", "Beam check: loads, moment and shear"],
+    ["tela-conf-pilar.png", "Column check: loads and second-order effects"],
+  ],
+  atWorkTitle: "The software at work",
+  atWork: ["Reinforced concrete · from 3D model to drawings · 1:18", "Steel structure and stair · 1:00", "Bracing and roof · 0:22", "Timber design · frame and roof · 0:18", "Steel connections · 0:14", "STATICA in a short video · 0:20"],
+  foundations: {
+    title: "STATICA Foundations, also made by me",
+    text: "Another piece of software produced by me. It designs foundations from the load plan, SPT soundings and load tests, with capacity, sizing, retaining and A1 drawing sheets.",
+    pics: [
+      ["tela-fund-planta3d.jpg", "Foundations: layout plan and 3D view of piles and caps (sample project)"],
+      ["tela-fund-sondagem.jpg", "SPT boring logs, meter by meter"],
+      ["tela-fund-prancha.jpg", "A1 drawing sheet of foundation caps"],
+    ],
+  },
+  modeler: {
+    title: "STATICA Modeler, also made by me",
+    text: "My free-form 3D modeling program: draw on a plane, push and pull to give volume, families of doors, windows and roofs, rendering to image or video, and file exchange such as IFC and DXF.",
+    pics: [
+      ["tela-modelador-3d.jpg", "Modeler: house in 3D perspective (ready-made model)"],
+      ["tela-modelador-planta.jpg", "House plan, with a cut at 1.2 m"],
+    ],
+  },
+};
+
+export const videos = {
+  title: "Still Standing.",
+  lead: "My videos from the series Ainda de Pé (“Still Standing”), about structures, architecture and construction, along with demos of my software. The videos are narrated in Portuguese.",
+  featured: ["Architecture", "Architecture and structure", "How structural decisions shape architectural space."],
+  seriesTitle: "Ainda de Pé series",
+  series: [
+    ["Architecture", "Architecture and structure", "7:30"],
+    ["Structures", "MASP: the load path", "1:00"],
+    ["Structures", "Shanghai Tower: structural modeling", "0:41"],
+    ["Construction", "Modern masonry design", "8:22"],
+    ["Construction", "Structural masonry", "8:48"],
+    ["Design", "Structural design", "8:19"],
+    ["Design", "Structural design roadmap", "7:49"],
+    ["Software", "Mastering CAD/TQS", "7:45"],
+  ],
+  staticaTitle: "STATICA and engineering",
+  statica: [
+    ["Structural modeling", "Steel and timber structures in STATICA", "0:16"],
+    ["Structural engineering", "Structural engineering: the load path", "1:31"],
+    ["Structures", "Where loads come from", "0:39"],
+  ],
+  caption: ["aindadepee.jpg", "Ainda de Pé · my video series"],
+};
+
+export const hosts = {
+  kicker: "For Worldpackers hosts",
+  title: "How I can help.",
+  lead: "I lived on a farm at ten and I adapt to every kind of practical, everyday work. When I am welcomed into your home or your project, I can help wherever needed and follow the routine of the household or the team.",
+  cards: [
+    ["Practical, everyday work", "Helping with day-to-day tasks, with measurements, organizing materials and maintenance agreed with the team."],
+    ["Drawings and documentation", "Preparing sketches, recording measurements and organizing the information the team needs for the next stages."],
+    ["Photography and video", "Photographing activities and editing short videos to show the team’s work."],
+  ],
+  profile: {
+    heading: "Profile for Worldpackers hosts",
+    name: "Rodolfo Scalone Bordin",
+    sub: "Civil engineer · Paraná, Brazil",
+    sections: [
+      ["Education and experience", "Civil engineer specialized in structural calculation and design, with experience in electrical and plumbing installations, construction execution and project management. My postgraduate training covers construction execution, reinforced concrete and foundations."],
+      ["Own software", "I developed STATICA Structure, software of my own authorship with modules for reinforced concrete, steel, timber, steel frame, structural masonry, retaining structures, foundations, decks, mixed structures and checking. I also made STATICA Foundations and STATICA Modeler."],
+      ["Sport and community", "I played competitive volleyball for 15 years as a registered athlete. In my mother’s social projects, I helped with photography and transporting materials. I lived on a farm at ten and feel at ease with practical work and varied routines."],
+      ["Languages", "Portuguese. Almost fluent English (not total yet), with ongoing study of technical English to reach fluency."],
+    ] as [string, string][],
+    contribute: [
+      "Support day-to-day tasks, take measurements, organize materials and help with maintenance agreed with the team.",
+      "Prepare sketches, organize documentation and record the progress of the work.",
+      "Photograph activities, edit short videos and help transport materials.",
+    ],
+  },
+};
+
+export const footer = {
+  title: "Shall we build a future of hope?",
+  place: "Paraná · Brazil",
+  brand: "STATICA / Life and engineering",
+  note: "STATICA is my logo: the personal brand I sign my projects and software with. It is not a company.",
+  copy: "© 2026 STATICA · Eng. Rodolfo Scalone Bordin · CREA PR-194341/D",
+};
