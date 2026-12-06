@@ -228,7 +228,7 @@ export const software = {
   lead1: "I made it myself. STATICA Structure is software produced by me, Rodolfo Scalone Bordin.",
   lead2:
     "It has modules for reinforced concrete, steel, timber, steel frame, structural masonry, retaining structures, foundations, decks, mixed structures and checking. Follow a reinforced concrete example from the plan and 3D model to internal force diagrams, rebar detailing and drawing sheets.",
-  main: ["software.webp", "Beam detailing in STATICA Structure"],
+  main: ["tela-desaprumo.webp", "Out-of-plumb (desaprumo) check per NBR 6118 in STATICA Structure"],
   modulePics: [
     ["module-concrete.jpg", "Reinforced concrete modeling"],
     ["module-steel.jpg", "Steel frame analysis"],
@@ -249,12 +249,10 @@ export const software = {
     ["tela-conf-viga.png", "Beam check: loads, moment and shear"],
     ["tela-conf-pilar.png", "Column check: loads and second-order effects"],
     ["tela-modelador-concreto.webp", "Reinforced concrete: 15-story building, plan and 3D model side by side"],
-    ["tela-detalhamento-viga.webp", "Beam detailing: drawing, 3D rebar and bar schedule"],
     ["tela-mista-nucleo.webp", "Mixed structure: steel frame around a rigid concrete core"],
     ["tela-fundacoes.webp", "Foundations: soil borings, pile layout and 3D view"],
     ["tela-compatibilizacao-3d.webp", "Coordination: 3D clash detection between plumbing, electrical and architecture"],
     ["tela-eletrica-planta.webp", "Electrical design: lighting and circuit plan with a 3D view of the house"],
-    ["tela-desaprumo.webp", "Reinforced concrete: out-of-plumb (desaprumo) check per NBR 6118 with wind directions"],
   ],
   atWorkTitle: "The software at work",
   // [legenda, arquivo de vídeo, pôster]
