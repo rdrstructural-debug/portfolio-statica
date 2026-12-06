@@ -2,11 +2,24 @@
 const M = `${import.meta.env.BASE_URL}media/`;
 export const media = (f: string) => M + f;
 
+// Vídeos com legenda em inglês (arquivo <nome>.en.vtt ao lado do .mp4).
+export const captioned = new Set<string>([
+  "cargas.mp4",
+  "roteiro-projeto.mp4",
+  "projeto-estrutural.mp4",
+  "arquitetura.mp4",
+  "cad-tqs.mp4",
+  "alvenaria.mp4",
+  "alvenaria-estrutural.mp4",
+  "jung.mp4",
+]);
+
 export const email = "rdrstructural@gmail.com";
 export const crea = "CREA PR-194341/D";
 
 export const nav = [
   ["About", "sobre"],
+  ["STATICA", "logo"],
   ["My life", "vida"],
   ["Engineering", "engenharia"],
   ["Drawings", "pranchas"],
@@ -32,6 +45,18 @@ export const about = {
     "My postgraduate training covers construction management, reinforced concrete structures and foundations. I also have training in project management, and my English is almost fluent: not total yet, and I keep studying technical English to reach full fluency.",
     "I am also in the final stage of the Italian citizenship process. My hearing in Venice was already scheduled, and the process stalled around the time Donald Trump took office.",
     "STATICA is my logo: the personal brand I sign my projects and software with. It is not a company.",
+  ],
+};
+
+export const logo = {
+  label: "The logo / why the name",
+  title: "Why STATICA?",
+  image: ["hero.webp", "Drawing of a large building with an S in the middle, the STATICA logo"],
+  caption: "STATICA · the logo drawn as a building",
+  paragraphs: [
+    "The name comes from statics, the part of physics we study in engineering: the study of bodies at rest, in balance. A structure that stands still, carrying its loads and not moving, is exactly what a structural engineer designs.",
+    "The S in the middle of the drawing comes from Scalone, my surname on my mother’s side. That is the S in Rodolfo Scalone Bordin.",
+    "So the logo joins the two things I sign: the physics of a body at rest, and my family name.",
   ],
 };
 
@@ -120,17 +145,6 @@ export const life = {
         ["Football · Me in the stands · 0:19", "estadio-eu.mp4", "poster-estadio-eu.jpg"],
       ],
     ],
-    [
-      "At the Grêmio Arena",
-      [
-        ["Grêmio Arena · On the way to the stands · 0:05", "arena-1.mp4", "poster-arena-1.jpg"],
-        ["Grêmio Arena · The crowd · 0:07", "arena-2.mp4", "poster-arena-2.jpg"],
-        ["Grêmio Arena · Singing with the crowd · 0:12", "arena-3.mp4", "poster-arena-3.jpg"],
-        ["Grêmio Arena · Flags in the stands · 0:19", "arena-4.mp4", "poster-arena-4.jpg"],
-        ["Grêmio Arena · Statue outside the stadium · 0:40", "arena-5.mp4", "poster-arena-5.jpg"],
-        ["Grêmio Arena · The Arena at night · 0:11", "arena-6.mp4", "poster-arena-6.jpg"],
-      ],
-    ],
   ] as [string, (readonly [string, string, string])[]][],
   youtubeTitle: "The crowd, on YouTube",
   youtube: [
@@ -156,7 +170,6 @@ export const engineering = {
     ["Renovation coordination", "I organized schedules, handled the purchase of materials and coordinated service providers."],
     ["Fieldwork in the United States", "I worked as a construction helper in masonry, general plumbing, decks and pergolas."],
   ],
-  illustration: ["hero.webp", "STATICA · Conceptual illustration"],
 };
 
 export const drawings = {

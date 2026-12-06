@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.240
+The actions that act on a building.
+
+00:00:02.240 --> 00:00:05.760
+Self-weight and walls generate permanent loads.
+
+00:00:05.760 --> 00:00:09.640
+People, furniture and wind generate variable actions.
+
+00:00:09.640 --> 00:00:12.600
+In slabs, bending and shear.
+
+00:00:12.600 --> 00:00:15.740
+Where slabs rest directly on columns, punching shear can occur.
+
+00:00:15.740 --> 00:00:21.260
+Beams resist bending, shear and, in some cases, torsion.
+
+00:00:21.260 --> 00:00:25.860
+In columns, compression can combine with bending and shear.
+
+00:00:25.860 --> 00:00:32.520
+Temperature, shrinkage and settlement also affect the structure, as do impacts and earthquakes.
+
+00:00:32.520 --> 00:00:39.560
+In a building with beams, vertical loads pass from the slabs to the beams, the columns and the foundations.

@@ -1,6 +1,6 @@
-import { useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { CursorPersonalizado } from "./components/integra/cursor-de-dois-circulos";
-import { about, crea, drawings, email, engineering, footer, hosts, intro, life, media, nav, software, story, videos } from "./content";
+import { about, captioned, crea, logo, drawings, email, engineering, footer, hosts, intro, life, media, nav, software, story, videos } from "./content";
 
 // Layout herdado do prompt do cursor: fundo #0e0e0e, rótulos pequenos espaçados,
 // títulos enormes com tracking apertado e destaque laranja #ff6a3d no hover.
@@ -34,10 +34,13 @@ function Photos({ list, cols }: { list: readonly (readonly string[])[]; cols?: s
 }
 
 function Cards({ list }: { list: readonly (readonly string[])[] }) {
+  // Colunas escolhidas pela quantidade de cartões, para a última linha nunca ficar com espaço vazio.
+  const n = list.length;
+  const cols = n % 3 === 0 ? "sm:grid-cols-3" : n % 2 === 0 ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3";
   return (
-    <div className="grid gap-px bg-white/10 sm:grid-cols-2 lg:grid-cols-3">
+    <div className={`grid gap-4 ${cols}`}>
       {list.map(([t, d], i) => (
-        <div key={t} className="flex flex-col gap-3 bg-[#0e0e0e] p-6">
+        <div key={t} className="flex flex-col gap-3 border border-white/10 bg-[#0e0e0e] p-6">
           <span className={LABEL}>{String(i + 1).padStart(2, "0")}</span>
           <h3 className="text-xl font-semibold tracking-[-0.02em]">{t}</h3>
           <p className="text-white/70">{d}</p>
@@ -71,10 +74,11 @@ function Lines({ list }: { list: readonly string[] }) {
   );
 }
 
-function Video({ file, poster, label }: { file: string; poster: string; label: string }) {
+function Video({ file, poster, label, autoPlay = false }: { file: string; poster: string; label: string; autoPlay?: boolean }) {
   return (
-    <video key={file} controls preload="none" playsInline poster={media(poster)} aria-label={label} className="aspect-video w-full bg-black">
+    <video key={file} controls autoPlay={autoPlay} preload={autoPlay ? "auto" : "none"} playsInline poster={media(poster)} aria-label={label} className="aspect-video w-full bg-black">
       <source src={media(file)} type="video/mp4" />
+      {captioned.has(file) && <track kind="subtitles" srcLang="en" label="English" src={media(file.replace(".mp4", ".en.vtt"))} default />}
     </video>
   );
 }
@@ -117,6 +121,13 @@ function FilmList({ title, list, current, onPick }: { title: string; list: reado
 export default function App() {
   const [filter, setFilter] = useState("All");
   const [film, setFilm] = useState<readonly string[]>(videos.series[0]);
+  const [picked, setPicked] = useState(false); // só toca sozinho depois que a pessoa escolhe um filme
+  const player = useRef<HTMLDivElement>(null);
+  const pickFilm = (f: readonly string[]) => {
+    setFilm(f);
+    setPicked(true);
+    player.current?.scrollIntoView({ behavior: "smooth", block: "center" }); // leva a tela até o player
+  };
   const filterKey: Record<string, string> = {
     Concrete: "Reinforced concrete",
     Steel: "Steel structure",
@@ -169,6 +180,21 @@ export default function App() {
           </a>
         </Section>
 
+        {/* Logo */}
+        <section id="logo" className={`${PAD} border-t border-white/10 py-24 sm:py-32`}>
+          <p className={LABEL}>{logo.label}</p>
+          <div className="mt-6 grid items-center gap-12 lg:grid-cols-[1.15fr_1fr]">
+            <figure className="flex flex-col gap-3">
+              <img src={media(logo.image[0])} alt={logo.image[1]} loading="lazy" className="w-full bg-white/5" />
+              <figcaption className={LABEL}>{logo.caption}</figcaption>
+            </figure>
+            <div className="flex flex-col gap-8">
+              <h2 className={H2}>{logo.title}</h2>
+              <Paragraphs list={logo.paragraphs} />
+            </div>
+          </div>
+        </section>
+
         {/* My story */}
         <Section id="historia" label="01 / My story · in the first person" title={story.title}>
           <Paragraphs list={story.paragraphs} />
@@ -219,19 +245,15 @@ export default function App() {
           <Cards list={engineering.services} />
           <h3 className={H3}>{engineering.expTitle}</h3>
           <Cards list={engineering.exp} />
-          <figure className="flex flex-col gap-2">
-            <img src={media(engineering.illustration[0])} alt="" loading="lazy" className="w-full max-w-3xl" />
-            <figcaption className={LABEL}>{engineering.illustration[1]}</figcaption>
-          </figure>
         </Section>
 
         {/* Drawings */}
         <Section id="pranchas" label="04 / STATICA technical portfolio · drawings 01—09" title={drawings.title}>
           <p className={BODY}>{drawings.lead}</p>
           <h3 className={H3}>Selected studies.</h3>
-          <div className="grid gap-px bg-white/10 sm:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-3">
             {drawings.selected.map(([cat, t]) => (
-              <div key={t} className="flex flex-col gap-2 bg-[#0e0e0e] p-6">
+              <div key={t} className="flex flex-col gap-2 border border-white/10 bg-[#0e0e0e] p-6">
                 <span className={LABEL}>{cat}</span>
                 <span className="text-xl font-semibold tracking-[-0.02em]">{t}</span>
               </div>
@@ -292,14 +314,14 @@ export default function App() {
         {/* Videos */}
         <Section id="videos" label="06 / Audiovisual collection · videos 01—11" title={videos.title}>
           <p className={BODY}>{videos.lead}</p>
-          <div className="flex max-w-4xl flex-col gap-3">
+          <div ref={player} className="flex max-w-4xl scroll-mt-10 flex-col gap-3">
             <span className={LABEL}>{film[0]}</span>
             <h3 className={H3}>{film[1]}</h3>
-            <Video file={film[3]} poster={film[4]} label={film[1]} />
+            <Video file={film[3]} poster={film[4]} label={film[1]} autoPlay={picked} />
             <p className="text-white/70">{film[5]}</p>
           </div>
-          <FilmList title={videos.seriesTitle} list={videos.series} current={film[3]} onPick={setFilm} />
-          <FilmList title={videos.staticaTitle} list={videos.statica} current={film[3]} onPick={setFilm} />
+          <FilmList title={videos.seriesTitle} list={videos.series} current={film[3]} onPick={pickFilm} />
+          <FilmList title={videos.staticaTitle} list={videos.statica} current={film[3]} onPick={pickFilm} />
           <Photos list={[videos.caption]} cols="max-w-xl" />
           <p className={LABEL}>{videos.caption[1]}</p>
         </Section>
