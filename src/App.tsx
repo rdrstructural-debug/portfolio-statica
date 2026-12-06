@@ -322,6 +322,26 @@ export default function App() {
         <Section id="anfitrioes" label={`07 / ${hosts.kicker} · collaboration`} title={hosts.title}>
           <p className={BODY}>{hosts.lead}</p>
           <Cards list={hosts.cards} />
+          <h3 className={H3}>{hosts.skillsTitle}</h3>
+          <p className={BODY}>{hosts.skillsLead}</p>
+          <div className="flex flex-col gap-6">
+            {hosts.skills.map(([level, items]) => (
+              <div key={level} className="flex flex-col gap-3">
+                <span className={LABEL}>{level}</span>
+                <ul className="flex flex-wrap gap-2">
+                  {items.map((it) => (
+                    <li key={it} className={`border px-3 py-1 text-sm ${level === "Expert" ? "border-[#ff6a3d] text-[#ff6a3d]" : "border-white/20 text-white/80"}`}>
+                      {it}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <figure className="flex max-w-md flex-col gap-2">
+            <img src={media(hosts.photo[0])} alt={hosts.photo[1]} loading="lazy" className="w-full bg-white/5 object-cover" />
+            <figcaption className="text-sm text-white/70">{hosts.photo[2]}</figcaption>
+          </figure>
           <div className="flex flex-col gap-6 border border-white/10 p-6 sm:p-10">
             <p className={LABEL}>{hosts.profile.heading}</p>
             <h3 className={H3}>{hosts.profile.name}</h3>

@@ -289,6 +289,17 @@ export const hosts = {
     ["Drawings and documentation", "Preparing sketches, recording measurements and organizing the information the team needs for the next stages."],
     ["Photography and video", "Photographing activities and editing short videos to show the team’s work."],
   ],
+  skillsTitle: "My skills",
+  skillsLead: "These are the skills I selected on Worldpackers, with my honest level for each one.",
+  skills: [
+    ["Expert", ["Music", "Pet sitting", "Teaching sports"]],
+    [
+      "Some experience",
+      ["Animal care", "Arts", "Cleaning help", "Writing content", "Meal preparation", "Farming and harvesting", "Gardening", "Construction and repairs", "Housekeeping", "Kitchen helper", "Night shift", "Painting and decoration", "Event and party organization", "Photography", "Reception", "Social media", "Social work", "Teaching languages", "Video production"],
+    ],
+    ["Want to learn", ["Administration", "Bartending", "Childcare", "Elderly care", "Local guide"]],
+  ] as [string, string[]][],
+  photo: ["tenda.png", "Rodolfo next to a blue tent in the mountains, above a sea of clouds", "Camping above the clouds"],
   profile: {
     heading: "Profile for Worldpackers hosts",
     name: "Rodolfo Scalone Bordin",
