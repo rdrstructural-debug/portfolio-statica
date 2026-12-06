@@ -254,6 +254,7 @@ export const software = {
     ["tela-fundacoes.webp", "Foundations: soil borings, pile layout and 3D view"],
     ["tela-compatibilizacao-3d.webp", "Coordination: 3D clash detection between plumbing, electrical and architecture"],
     ["tela-eletrica-planta.webp", "Electrical design: lighting and circuit plan with a 3D view of the house"],
+    ["tela-desaprumo.webp", "Reinforced concrete: out-of-plumb (desaprumo) check per NBR 6118 with wind directions"],
   ],
   atWorkTitle: "The software at work",
   // [legenda, arquivo de vídeo, pôster]
