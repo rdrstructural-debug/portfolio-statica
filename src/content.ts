@@ -27,7 +27,7 @@ export const nav = [
 ] as const;
 
 export const intro = {
-  kicker: "This page is about my whole life, with the goal of becoming a Worldpackers host:",
+  kicker: "This page is about my whole life, with the goal of volunteering abroad with Worldpackers:",
   lead: "Engineering, volleyball, family, music and social projects.",
   tags: ["Engineering", "Sport", "Music", "Community"],
   title: ["Rodolfo Bordin.", "Far beyond engineering."],
