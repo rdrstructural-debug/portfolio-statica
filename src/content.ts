@@ -278,7 +278,7 @@ export const software = {
 
 export const videos = {
   title: "Still Standing.",
-  lead: "My videos from the series Ainda de Pé (“Still Standing”), about structures, architecture and construction, along with demos of my software. The videos are narrated in Portuguese.",
+  lead: "Ainda de Pé (“Still Standing”) is the YouTube channel I created to talk about engineering and the concepts of structural engineering. The name comes from the idea of a structure that stays standing. Here are my videos about structures, architecture and construction, along with demos of my software. The videos are narrated in Portuguese.",
   seriesTitle: "Ainda de Pé series",
   // [categoria, título, duração, arquivo de vídeo, pôster, descrição]
   series: [
@@ -293,7 +293,7 @@ export const videos = {
     ["Structural engineering", "Structural engineering: the load path", "1:31", "structural-analysis.mp4", "structural-analysis-poster.webp", "Made by me for my basic structural design (concepção estrutural) classes for civil engineering students: the load path, internal forces and stability of a structure."],
     ["Structures", "Where loads come from", "0:39", "cargas.mp4", "poster-cargas.jpg", "Also made by me for my basic structural design classes for civil engineering students: the permanent and variable loads acting on a building."],
   ] as (readonly string[])[],
-  caption: ["aindadepee.jpg", "Ainda de Pé · my video series"],
+  caption: ["aindadepee.jpg", "Ainda de Pé (“Still Standing”) · my YouTube channel about structural engineering"],
 };
 
 export const hosts = {
