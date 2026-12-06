@@ -143,6 +143,25 @@ export const life = {
         ["Football · Me in the stands · 0:19", "estadio-eu.mp4", "poster-estadio-eu.jpg"],
       ],
     ],
+    [
+      "More music",
+      [
+        ["Music · Guitar session · 0:52", "violao-2.mp4", "poster-violao-2.jpg"],
+        ["Music · Guitar, audio only · 0:25", "violao-3.mp4", "poster-violao-3.jpg"],
+        ["Music · Guitar practice · 1:00", "violao-4.mp4", "poster-violao-4.jpg"],
+        ["Music · Guitar practice · 0:36", "violao-5.mp4", "poster-violao-5.jpg"],
+      ],
+    ],
+    [
+      "More from the stands",
+      [
+        ["Football · The crowd sings · 0:48", "torcida-2.mp4", "poster-torcida-2.jpg"],
+        ["Football · Jamais comparem · 0:41", "torcida-3.mp4", "poster-torcida-3.jpg"],
+        ["Football · Pra fechar! · 0:18", "torcida-4.mp4", "poster-torcida-4.jpg"],
+        ["Football · The stadium on match day · 0:34", "estadio-2.mp4", "poster-estadio-2.jpg"],
+      ],
+    ],
+    ["Table tennis", [["Sport · Table tennis rematch · 0:12", "mesa-pingpong.mp4", "poster-mesa-pingpong.jpg"]]],
   ] as [string, (readonly [string, string, string])[]][],
   youtubeTitle: "The crowd, on YouTube",
   youtube: [
