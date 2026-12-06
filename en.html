@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050608">
+  <meta name="description" content="The story of Rodolfo Scalone Bordin: civil engineering, 15 years of competitive volleyball, social projects, music and life in Paraná, Brazil.">
+  <title>Rodolfo Bordin | Life and Engineering</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./statica.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Skip to content</a>
+  <div class="guides" aria-hidden="true"></div>
+  <header class="hud hud-top">
+    <a class="brand" href="#inicio">STATICA</a>
+    <button type="button" id="menu-open" aria-haspopup="dialog" aria-controls="menu">{ MENU }</button>
+  </header>
+  <div class="hud hud-bottom">
+    <span class="progress" aria-hidden="true">SCROLL <b id="percent">00%</b></span>
+    <a href="#inicio">BACK TO TOP <span aria-hidden="true">↗</span></a>
+  </div>
+  <dialog class="menu" id="menu" aria-label="Main menu">
+    <div class="menu-head"><span>STATICA / INDEX</span><button type="button" data-close>{ CLOSE }</button></div>
+    <nav aria-label="Main navigation">
+      <a href="#inicio"><sup>00</sup>Start<em>↗</em></a>
+      <a href="#sobre"><sup>01</sup>About<em>↗</em></a>
+      <a href="#vida"><sup>02</sup>My life<em>↗</em></a>
+      <a href="#engenharia"><sup>03</sup>Engineering<em>↗</em></a>
+      <a href="#pranchas"><sup>04</sup>Drawings<em>↗</em></a>
+      <a href="#software"><sup>05</sup>Software<em>↗</em></a>
+      <a href="#videos"><sup>06</sup>Videos<em>↗</em></a>
+      <a href="#anfitrioes"><sup>07</sup>Hosts<em>↗</em></a>
+      <a href="./index.html"><sup>PT</sup>Versão em português<em>↗</em></a>
+    </nav>
+  </dialog>
+
+  <main id="conteudo">
+    <div class="opening" id="inicio">
+      <div class="stage" aria-hidden="true">
+        <div class="orb-fallback"></div>
+        <canvas class="orb"></canvas>
+        <div class="horizontal"></div>
+        <svg class="geometry" viewBox="0 0 1000 1000" fill="none" stroke="currentColor" stroke-width=".65">
+          <circle cx="500" cy="500" r="250"/><circle cx="250" cy="500" r="250"/><circle cx="750" cy="500" r="250"/>
+          <circle cx="500" cy="250" r="250"/><circle cx="500" cy="750" r="250"/>
+          <circle cx="375" cy="500" r="125"/><circle cx="625" cy="500" r="125"/>
+          <circle cx="500" cy="375" r="125"/><circle cx="500" cy="625" r="125"/>
+        </svg>
+        <div class="stage-shade"></div>
+        <div class="orb-pointer">+</div>
+      </div>
+      <div class="opening-copy">
+        <section class="hero" aria-labelledby="headline">
+          <div class="hero-notice">THIS PAGE IS ABOUT MY WHOLE LIFE:<br>ENGINEERING, VOLLEYBALL, FAMILY, MUSIC<br>AND SOCIAL PROJECTS.</div>
+          <ul class="disciplines" aria-label="Parts of my life"><li>{ ENGINEERING }</li><li>{ SPORT }</li><li>{ MUSIC }</li><li>{ COMMUNITY }</li></ul>
+          <h1 id="headline"><span>Rodolfo <em>Bordin.</em></span><span>Far beyond</span><span>engineering<em>.</em></span></h1>
+        </section>
+        <section class="profile inset" id="sobre" aria-labelledby="sobre-titulo">
+          <div class="profile-label" data-reveal><span>01 / ABOUT ME</span><span>PARANÁ, BR</span></div>
+          <h2 id="sobre-titulo" data-reveal>Hello<em>.</em></h2>
+          <div class="profile-copy" data-reveal>
+            <p>I am <em>Rodolfo Bordin.</em><br>A civil engineer,<br>and my life doesn’t stop there.</p>
+            <p>I am a civil engineer specialized in structural analysis and design. I have worked on many structural, electrical and plumbing projects, and I have hands-on experience in building construction.</p>
+            <p>My postgraduate training covers construction management, reinforced concrete structures and foundations. I also have training in project management, and I am finishing the final stage of my technical English studies to reach fluency.</p>
+            <p>I am also in the final stage of the Italian citizenship process. My hearing in Venice was already scheduled, and the process stalled around the time Donald Trump took office.</p>
+            <p>STATICA is my logo: the personal brand I sign my projects and software with. It is not a company.</p>
+            <a class="text-link" href="#historia">MY STORY <span>↗</span></a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="areas inset" id="historia" aria-labelledby="historia-titulo">
+      <div class="section-id" data-reveal><span>01 / MY STORY</span><span>IN THE FIRST PERSON</span></div>
+      <h2 id="historia-titulo" data-reveal>Where <em>I come from.</em></h2>
+      <div class="story">
+        <p data-reveal>Looking back, I realize I was a very shy and quiet child, the kind who prefers not to draw attention. I usually just followed the group and never tried to stand out. But in my teens and at university, I understood that I needed to learn to engage more with the world. That was when, almost by instinct, I built a social defense mechanism: I became much more outgoing, started entertaining people and tried to please everyone so I could make friends easily.</p>
+        <p data-reveal>That behavior worked well for a while and helped me move through the social scene of that phase. After I graduated and started my professional life, I reflected and realized that the very extroverted character did not fully represent who I am. Today I am in a very positive phase of self-discovery, accepting my true personality and my natural nuances.</p>
+        <p data-reveal>Professionally, I found my path in civil engineering. As a structural designer, my responsibility is to ensure the safety and the logic of every building. I design and detail the “skeleton” of structures (beams, slabs and columns), turning complex mathematical calculations into precise technical drawings so the construction team can build safely.</p>
+        <p data-reveal>Beyond engineering, sport is a big part of my life. I was a competitive volleyball player from age 13 to 28 and, although I play less today, I still love being on the court. I have always been very active: I played tennis, and today I play beach tennis and pickleball. That sporting background also reached teaching. Influenced by my mother, who runs a gym with programs for children, I had the opportunity to teach volleyball and futsal to kids. Being in that environment gives me a true sense of purpose. I feel my story combines the simplicity of growing up on a farm, the precision of structural engineering and the energy of sport.</p>
+        <div class="photo-row" data-reveal><figure><img src="./media/foto-15.png" alt="Youth volleyball team in white jerseys posing in an indoor court" loading="lazy" width="350" height="350"></figure><figure><img src="./media/foto-24.png" alt="Volleyball team in blue jerseys posing on a court" loading="lazy" width="350" height="350"></figure><figure><img src="./media/foto-16.png" alt="University team in green jerseys posing on a court" loading="lazy" width="350" height="350"></figure></div>
+      </div>
+      <h3 class="sub-heading" data-reveal>My experience</h3>
+      <dl class="columns columns-two">
+        <div data-reveal><dt>Education and sport</dt><dd>My teaching experience started early, at my family’s gym. As a coach of children’s volleyball and futsal, I learned a lot about relationships, patience and how to explain concepts in an accessible way.</dd></div>
+        <div data-reveal><dt>Lessons and mentoring</dt><dd>After graduating in Civil Engineering, I began giving private lessons in physics and structural design, helping students and professionals understand the practical logic behind engineering.</dd></div>
+        <div data-reveal><dt>Construction and renovations</dt><dd>In construction, I worked on large-scale builds, including residential and commercial buildings, as well as complex renovations such as bank branches. In these projects, precision and strict deadlines are essential.</dd></div>
+        <div data-reveal><dt>Public projects</dt><dd>I have also worked with public tenders, managing projects of social and urban impact, such as building and revitalizing public squares for local communities.</dd></div>
+      </dl>
+      <h3 class="sub-heading" data-reveal>Travel experiences</h3>
+      <div class="story">
+        <p data-reveal>My travels and experiences outside my hometown include international tourism, moves because of my career and living abroad. At 15, I took a memorable trip through Europe: Switzerland, London, Liverpool, Venice, Florence, Rome and Berlin. The demands of engineering also took me to live and work in several Brazilian cities, such as Porto Alegre, Campo Grande, Itajaí, Tijucas do Sul and Curitiba. I also lived for a while in the United States, where my sister lives, and worked building wooden decks and pergolas alongside my brother-in-law, which added practical, international experience to my background. Getting to know a piece of each culture I met, in the great European capitals at 15, in the different regions of Brazil where I put down roots to work, or in the intense immersion in the United States, was one of the biggest boosts to my personal and professional growth.</p>
+        <p data-reveal>Leaving the countryside of Paraná to broaden my horizons showed me that the world is immense and full of countless ways of seeing life. Every city I lived in, dealing with the pace of large construction projects in Porto Alegre, Campo Grande, Itajaí, Tijucas do Sul and Curitiba, or building wooden structures with my brother-in-law in the United States, demanded a huge capacity for adaptation from me. I learned that every place has its own rhythm, its unwritten rules and its own soul.</p>
+        <p data-reveal>That cultural immersion burst my bubbles and shaped how I see people and society. I came to understand that the diversity of thoughts and customs enriches any path in life. Whether spending time with children on the courts, talking with workers and clients on complex building sites, or seeking self-knowledge in adult life, that background gave me mental flexibility, empathy and a much more attentive ear for understanding others. In the end, every piece of culture I absorbed became part of who I am today, stitching my roots on the farm together with the versatility of someone who learned to get by anywhere in the world.</p>
+        <div class="photo-row" data-reveal><figure><img src="./media/foto-17.png" alt="Rodolfo and a friend walking along a street in Berlin in winter" loading="lazy" width="350" height="350"></figure><figure><img src="./media/foto-13.png" alt="Rodolfo sitting on train tracks with forested hills behind him" loading="lazy" width="350" height="350"></figure></div>
+      </div>
+      <h3 class="sub-heading" data-reveal>Volunteering</h3>
+      <div class="story">
+        <p data-reveal>My path is intertwined with a strong sense of volunteering and social responsibility, which has always been present, even before I fully realized the impact of those actions. My first experiences came from home, accompanying and helping my father in his work as a physical education teacher, where I learned early the value of sharing knowledge and supporting the development of others. That vocation for sport and teaching stayed with me, and I kept living it by teaching volleyball in my town, encouraging sport and community integration.</p>
+        <div class="photo-row" data-reveal><figure><img src="./media/foto-25.png" alt="Rodolfo with a group of women on a beach volleyball court" loading="lazy" width="350" height="350"></figure></div>
+        <p data-reveal>At university, I took that commitment into engineering through a very special social program in which we built houses for low-income families using recycled materials. There I could combine the technique of my training with the desire to transform realities, seeing up close how engineering can be a powerful tool for social justice. These experiences, from helping in my father’s classes to community building, formed the basis of my interest in volunteering. They showed me that putting knowledge at the service of others is not just an act of giving, but an exchange that teaches us about empathy, resilience and, above all, about the positive impact we can have when we dedicate our time to doing something good.</p>
+        <p data-reveal>Faced with that emptiness, do I complain? No. And what is it, after all? There are people who don’t even have the chance to look around, because they need protection from war, they need food. They have no time for that, and a moment, a small piece of happiness, is the greatest gift they receive.</p>
+      </div>
+      <h3 class="sub-heading" data-reveal>What I seek</h3>
+      <div class="story">
+        <p data-reveal>Even with everything I have told, all the knowledge I have, the sports I have played, the volunteering I have done and everything I have lived, I still feel I haven’t done much with my life. I am 32, and there is an emptiness in me that I am always trying to understand. Every now and then, like a star that suddenly appears, a voice tells me that maybe I don’t need to follow the path of being very successful like the rest of my family, and that instead I could live the things that give me moments of real happiness: helping people, making a difference in the world even when humanity seems to be falling apart every minute, putting a smile on someone’s face or helping feed those who are hungry.</p>
+        <p data-reveal>That makes me set aside a little of the vanity I have always had. I won’t lie: I am vain, I like looking good and dressing the way I want, but I realized that was never the path to happiness. Happiness also doesn’t have to be a total, constant state of perfection. I think the existential emptiness I feel may be pointing toward helping others, exchanging cultures, living experiences I never had the chance to live and connecting with real, genuine people, because today the world has become too automatic and fake.</p>
+        <p data-reveal>When I look for the origin of this desire, I go back to the farm where I lived at ten. It was there, in the countryside of Paraná, that I learned early what a simple, practical life is: following the routine of the place, helping with what needed to be done and valuing what you have. That simplicity never left me. Because of it, I feel at ease with practical work, with simple people and with any new routine, and I adapt easily wherever I am welcomed.</p>
+        <div class="photo-row" data-reveal><figure><img src="./media/foto-18.png" alt="Rodolfo sitting on a rock looking over a huge valley" loading="lazy" width="350" height="350"></figure><figure><img src="./media/foto-23.png" alt="Rodolfo sitting on top of a hill with the mountain range behind him" loading="lazy" width="350" height="350"></figure></div>
+        <p data-reveal>That is why what I want now is very concrete. I want to get to know new cultures and new people, to understand up close how each one lives, what they eat, what they celebrate and how they see the world. I want to be welcomed, sit at the table, hear stories and learn from those who think differently from me. In my travels and in the cities where I lived, I saw that each place has its own rhythm and soul, and I feel I have still seen very little.</p>
+        <div class="photo-row" data-reveal><figure><img src="./media/foto-14.png" alt="Rodolfo and friends sitting together on a rock at the top of a mountain range" loading="lazy" width="350" height="350"></figure><figure><img src="./media/foto-19.png" alt="Group climbing a tight forest trail with camping backpacks" loading="lazy" width="350" height="350"></figure><figure><img src="./media/foto-22.png" alt="Rodolfo and a friend with arms open on the summit, mountains behind them" loading="lazy" width="350" height="350"></figure></div>
+        <p data-reveal>I also want to work, in any way and on any task. I can help on a building site, with maintenance and with keeping the house organized, take measurements and make sketches, carry materials, take photos, edit videos, teach what I know and learn what I don’t. I don’t seek status or comfort: I seek to be useful. For me, work is the best way to repay those who open their door to me, and it is in work that I feel whole.</p>
+        <div class="photo-row" data-reveal><figure><img src="./media/foto-20.png" alt="Silhouette of Rodolfo photographing the sunset above the clouds" loading="lazy" width="350" height="350"></figure></div>
+        <p data-reveal>If I can leave something behind wherever I pass, I want it to be something good: a solid structure, a more organized home, a conversation that did someone good, a smile, a shared meal. After years of drawing the skeleton of buildings, I also want to dedicate myself to what supports people. I am open, with time, willingness and a desire to learn. If you believe I can help, it will be a pleasure to be welcomed.</p>
+        <div class="photo-row" data-reveal><figure><img src="./media/foto-12.png" alt="Rodolfo with arms open on top of a mountain, clouds behind him" loading="lazy" width="350" height="350"></figure><figure><img src="./media/foto-21.png" alt="Rodolfo smiling with his dog" loading="lazy" width="350" height="350"></figure></div>
+      </div>
+    </section>
+
+    <section class="areas inset" id="vida" aria-labelledby="vida-titulo">
+      <div class="section-id" data-reveal><span>02 / MY LIFE</span><span>IT’S NOT JUST ENGINEERING</span></div>
+      <h2 id="vida-titulo" data-reveal>A whole <em>life.</em></h2>
+      <p class="lead" data-reveal>Engineering is one part. Volleyball, my family’s link with physical education, social projects and music also tell who I am.</p>
+      <dl class="columns">
+        <div data-reveal><dt>15 years of competitive volleyball</dt><dd>I played competitive volleyball as a registered athlete from age 13 to 28. Physical education is part of the training of my father, my mother and my sister. My mother runs a gym, and my sister has taught volleyball and guitar.</dd></div>
+        <div data-reveal><dt>Social projects</dt><dd>I contributed to several of my mother’s social projects, photographing activities and helping carry materials.</dd></div>
+        <div data-reveal><dt>Music and the mind</dt><dd>I play guitar and like reading about psychology, the mind and neurology.</dd></div>
+      </dl>
+      <h3 class="sub-heading" data-reveal>The mind</h3>
+      <figure class="life-wide" data-reveal>
+        <video controls preload="none" playsinline poster="./media/filme-jung.jpg" aria-label="The mind according to Jung"><source src="./media/jung.mp4" type="video/mp4"></video>
+        <figcaption>Psychology · The mind according to Jung · 6:52</figcaption>
+      </figure>
+      <h3 class="sub-heading" data-reveal>Music and the stands</h3>
+      <div class="life-tall">
+        <figure data-reveal>
+          <video controls preload="none" playsinline poster="./media/poster-violao.jpg" aria-label="Rodolfo playing guitar"><source src="./media/violao.mp4" type="video/mp4"></video>
+          <figcaption>Music · My guitar · 0:53</figcaption>
+        </figure>
+        <figure data-reveal>
+          <video controls preload="none" playsinline poster="./media/poster-estadio-torcida.jpg" aria-label="Grêmio fans in the stadium"><source src="./media/estadio-torcida.mp4" type="video/mp4"></video>
+          <figcaption>Football · The Grêmio crowd · 0:31</figcaption>
+        </figure>
+        <figure data-reveal>
+          <video controls preload="none" playsinline poster="./media/poster-estadio-eu.jpg" aria-label="Rodolfo in the stadium with the crowd"><source src="./media/estadio-eu.mp4" type="video/mp4"></video>
+          <figcaption>Football · Me in the stands · 0:19</figcaption>
+        </figure>
+      </div>
+      <h3 class="sub-heading" data-reveal>The crowd, on YouTube</h3>
+      <div class="life-youtube">
+        <figure data-reveal>
+          <iframe src="https://www.youtube-nocookie.com/embed/H2CXgEYBuy8" title="Te dou a vida: Grêmio vs Atlético-MG, Copa do Brasil 26" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <figcaption>Te dou a vida: Grêmio vs Atlético-MG, Copa do Brasil 26 · video by Richard Ducker · <a href="https://www.youtube.com/watch?v=H2CXgEYBuy8" target="_blank" rel="noopener">watch on YouTube ↗</a></figcaption>
+        </figure>
+        <figure data-reveal>
+          <iframe src="https://www.youtube-nocookie.com/embed/r3_jwsP1XYw" title="Grêmio crowd show in the match against Mirassol" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <figcaption>Grêmio crowd show in the match against Mirassol · video by Richard Ducker · <a href="https://www.youtube.com/watch?v=r3_jwsP1XYw" target="_blank" rel="noopener">watch on YouTube ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="areas inset" id="engenharia" aria-labelledby="engenharia-titulo">
+      <div class="section-id" data-reveal><span>03 / PROFESSIONAL PRACTICE</span><span>FROM CALCULATION TO SITE</span></div>
+      <h2 id="engenharia-titulo" data-reveal>Civil <em>engineering.</em></h2>
+      <p class="lead" data-reveal>My work covers structural calculation, complementary projects and construction execution.</p>
+      <div class="services">
+        <article class="service" data-reveal><svg viewBox="0 0 240 160" fill="none" stroke="currentColor" aria-hidden="true"><path d="M50 135V30h140v105M50 65h140M50 100h140M97 30v105M143 30v105M35 135h170"/></svg><div><span>01</span><h3>Structural design</h3><p>I analyze structures and prepare calculations and drawings in concrete, steel and structural masonry.</p></div></article>
+        <article class="service" data-reveal><svg viewBox="0 0 240 160" fill="none" stroke="currentColor" aria-hidden="true"><path d="M108 20h24v70h-24zM75 90h90v28H75zM30 118h180M45 135l15-17M85 135l15-17M125 135l15-17M165 135l15-17"/></svg><div><span>02</span><h3>Foundations</h3><p>I study foundation solutions and detail elements such as isolated footings.</p></div></article>
+        <article class="service" data-reveal><svg viewBox="0 0 240 160" fill="none" stroke="currentColor" aria-hidden="true"><path d="M30 80h45M165 80h45M120 20v30M120 110v30"/><circle cx="120" cy="80" r="30"/><circle cx="120" cy="80" r="45"/><path d="M128 58l-18 25h20l-18 22"/></svg><div><span>03</span><h3>Electrical design</h3><p>I develop electrical designs as part of a building’s complementary projects.</p></div></article>
+        <article class="service" data-reveal><svg viewBox="0 0 240 160" fill="none" stroke="currentColor" aria-hidden="true"><path d="M35 40h80v55h90M35 54h66v55h104M70 40v14M170 95v14"/><circle cx="115" cy="95" r="5"/></svg><div><span>04</span><h3>Plumbing design</h3><p>I prepare drawings for building water and sewage installations.</p></div></article>
+        <article class="service" data-reveal><svg viewBox="0 0 240 160" fill="none" stroke="currentColor" aria-hidden="true"><path d="M70 140V25l125 25H45v-5l25-20M70 50l35-17M105 50V33M175 50v45M162 95h26v18h-26zM45 140h160"/></svg><div><span>05</span><h3>Construction execution</h3><p>I work on site and connect design decisions to the stages of execution.</p></div></article>
+        <article class="service" data-reveal><svg viewBox="0 0 240 160" fill="none" stroke="currentColor" aria-hidden="true"><path d="M40 25v115h165M62 42h58v14H62zM92 70h65v14H92zM130 98h65v14h-65zM120 49h12v21M157 77h12v21"/></svg><div><span>06</span><h3>Project management</h3><p>I help organize scope, drawings and the information teams need to carry out the work.</p></div></article>
+      </div>
+      <h3 class="sub-heading" data-reveal>Experience in construction <em>and renovations.</em></h3>
+      <dl class="columns">
+        <div data-reveal><dt>Site coordination</dt><dd>I supervised crews and services, followed the production of asphalt mix and coordinated the logistics of machinery and teams.</dd></div>
+        <div data-reveal><dt>Renovation coordination</dt><dd>I organized schedules, handled the purchase of materials and coordinated service providers.</dd></div>
+        <div data-reveal><dt>Fieldwork in the United States</dt><dd>I worked as a construction helper in masonry, general plumbing, decks and pergolas.</dd></div>
+      </dl>
+      <figure class="concept" data-reveal><img src="./media/hero.webp" alt="" width="1434" height="1920" loading="lazy"><figcaption>STATICA · Conceptual illustration</figcaption></figure>
+    </section>
+
+    <section class="works inset" id="pranchas" aria-labelledby="pranchas-titulo">
+      <div class="section-id" data-reveal><span>04 / STATICA TECHNICAL PORTFOLIO</span><span>DRAWINGS 01—09</span></div>
+      <h2 id="pranchas-titulo" data-reveal>Drawings <em>and studies.</em></h2>
+      <p class="lead" data-reveal>See how plans, sections and models help explain different building systems.</p>
+      <h3 class="sub-heading" data-reveal>Selected <em>studies.</em></h3>
+      <div class="study-links">
+        <button type="button" data-study="edificio" data-reveal><span>REINFORCED CONCRETE</span><strong>Seven-story building</strong><span>READ STUDY ↗</span></button>
+        <button type="button" data-study="aco" data-reveal><span>STEEL STRUCTURE</span><strong>Steel portal frame</strong><span>READ STUDY ↗</span></button>
+        <button type="button" data-study="plumbing" data-reveal><span>PLUMBING DESIGN</span><strong>Residential sanitary sewer</strong><span>READ STUDY ↗</span></button>
+      </div>
+      <h3 class="sub-heading" data-reveal>All technical <em>samples.</em></h3>
+      <div class="filters" role="group" aria-label="Filter projects by discipline">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="concrete" aria-pressed="false">Concrete</button>
+        <button type="button" data-filter="steel" aria-pressed="false">Steel</button>
+        <button type="button" data-filter="masonry" aria-pressed="false">Masonry</button>
+        <button type="button" data-filter="framing" aria-pressed="false">Drywall renovation</button>
+        <button type="button" data-filter="foundations" aria-pressed="false">Foundations</button>
+        <button type="button" data-filter="plumbing" aria-pressed="false">Plumbing</button>
+        <button type="button" data-filter="fire" aria-pressed="false">Fire safety</button>
+        <button type="button" data-filter="assessment" aria-pressed="false">Assessment</button>
+      </div>
+      <p class="hint" data-reveal>Click a drawing to open the full image and zoom in.</p>
+      <p id="filter-status" class="sr-only" role="status"></p>
+      <div class="work-grid" id="work-grid">
+        <article class="work" data-field="concrete" data-reveal><button class="case-button" type="button" data-case="edificio" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Portfolio study with a 3D perspective, typical-floor formwork plan and beam and column details."><div class="work-image"><img src="./media/edificio.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Seven-story building</h3><span>01</span></div><span class="work-kind">Reinforced concrete</span></button></article>
+        <article class="work" data-field="framing" data-reveal><button class="case-button" type="button" data-case="framing" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Commercial renovation plan with wall sections to be opened and execution notes for metal studs and drywall."><div class="work-image"><img src="./media/framing.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Commercial renovation</h3><span>02</span></div><span class="work-kind">Drywall framing</span></button></article>
+        <article class="work" data-field="steel" data-reveal><button class="case-button" type="button" data-case="aco" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Study of a steel warehouse with portal frames, perspectives and sections."><div class="work-image"><img src="./media/aco.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Steel portal frame</h3><span>03</span></div><span class="work-kind">Steel structure</span></button></article>
+        <article class="work" data-field="masonry" data-reveal><button class="case-button" type="button" data-case="alvenaria" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Structural masonry modeling example with first-course plan and wall elevations."><div class="work-image"><img src="./media/alvenaria.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Modulation and modeling</h3><span>04</span></div><span class="work-kind">Structural masonry</span></button></article>
+        <article class="work" data-field="foundations" data-reveal><button class="case-button" type="button" data-case="concreto" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Shallow foundation study with layout plan, perspective and isolated footing details."><div class="work-image"><img src="./media/concreto.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Shallow foundations</h3><span>05</span></div><span class="work-kind">Foundations</span></button></article>
+        <article class="work" data-field="foundations" data-reveal><button class="case-button" type="button" data-case="piles" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Preliminary study of pile layout, pile caps and tie beams."><div class="work-image"><img src="./media/piles.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Pile layout</h3><span>06</span></div><span class="work-kind">Foundations</span></button></article>
+        <article class="work" data-field="plumbing" data-reveal><button class="case-button" type="button" data-case="plumbing" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Residential example with sanitary sewer and venting plan, isometric and bathroom detail."><div class="work-image"><img src="./media/plumbing.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Residential sanitary sewer</h3><span>07</span></div><span class="work-kind">Plumbing design</span></button></article>
+        <article class="work" data-field="fire" data-reveal><button class="case-button" type="button" data-case="fire-safety" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Residential example with exit signs, emergency lighting and extinguisher placement and details."><div class="work-image"><img src="./media/fire-safety.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Exit and emergency lighting</h3><span>08</span></div><span class="work-kind">Fire safety</span></button></article>
+        <article class="work" data-field="assessment" data-reveal><button class="case-button" type="button" data-case="structural-assessment" aria-haspopup="dialog" aria-controls="case-dialog" data-description="Anonymized excerpt of a report with inspection notes, mapped damage and a risk prioritization matrix."><div class="work-image"><img src="./media/structural-assessment.webp" alt="" width="1200" height="750" loading="lazy"><span aria-hidden="true">+</span></div><div class="work-title"><h3>Inspection report sample</h3><span>09</span></div><span class="work-kind">Structural assessment</span></button></article>
+      </div>
+    </section>
+
+    <section class="areas inset" id="software" aria-labelledby="software-titulo">
+      <div class="section-id" data-reveal><span>05 / MY SOFTWARE</span><span>DEVELOPED BY ME</span></div>
+      <h2 id="software-titulo" data-reveal>STATICA <em>Structure.</em></h2>
+      <p class="authorship" data-reveal>I made it myself. STATICA Structure is software <em>produced by me,</em> Rodolfo Scalone Bordin.</p>
+      <p class="lead" data-reveal>It has modules for reinforced concrete, steel, timber, steel frame, structural masonry, retaining structures, foundations, decks, mixed structures and checking. Follow a reinforced concrete example from the plan and 3D model to internal force diagrams, rebar detailing and drawing sheets.</p>
+      <div class="actions" data-reveal>
+        <a class="text-link" href="#videos" data-watch="statica-steel-timber">WATCH THE STEEL AND TIMBER DEMO <span>↗</span></a>
+      </div>
+      <figure class="shot" data-reveal><img src="./media/software.webp" alt="STATICA Structure interface with a beam section, internal force diagram and reinforcement detailing" width="1048" height="544" loading="lazy"><figcaption>Beam detailing in STATICA Structure</figcaption></figure>
+      <div class="columns modules">
+        <figure data-reveal><a href="./media/module-concrete.jpg" target="_blank" rel="noopener"><img src="./media/module-concrete.jpg" alt="Plan, 3D frame and column properties in the reinforced concrete module" width="1600" height="900" loading="lazy"><span>Reinforced concrete modeling</span></a></figure>
+        <figure data-reveal><a href="./media/module-steel.jpg" target="_blank" rel="noopener"><img src="./media/module-steel.jpg" alt="3D steel frame with bending moment diagrams" width="1600" height="900" loading="lazy"><span>Steel frame analysis</span></a></figure>
+        <figure data-reveal><a href="./media/module-foundations.jpg" target="_blank" rel="noopener"><img src="./media/module-foundations.jpg" alt="Plan, sections, reinforcement and 3D preview of a pile cap" width="1600" height="900" loading="lazy"><span>Pile cap detailing</span></a></figure>
+      </div>
+      <h3 class="sub-heading" data-reveal>The modules of my software</h3>
+      <ul class="module-list" data-reveal><li>Reinforced concrete</li><li>Steel</li><li>Timber</li><li>Steel frame (LSF)</li><li>Structural masonry</li><li>Retaining walls and tanks</li><li>Foundations</li><li>Deck</li><li>Mixed structures</li><li>Checking</li></ul>
+      <h3 class="sub-heading" data-reveal>Screens of my software</h3>
+      <div class="screens">
+        <figure data-reveal><a href="./media/tela-concreto.webp" target="_blank" rel="noopener"><img src="./media/tela-concreto.webp" alt="STATICA Structure screen. Reinforced concrete: house with cantilevers, 3D model and piles" loading="lazy"><span>Reinforced concrete: house with cantilevers, 3D model and piles ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-steel-frame.webp" target="_blank" rel="noopener"><img src="./media/tela-steel-frame.webp" alt="STATICA Structure screen. Steel frame (LSF): plan and 3D structure" loading="lazy"><span>Steel frame (LSF): plan and 3D structure ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-alvenaria.webp" target="_blank" rel="noopener"><img src="./media/tela-alvenaria.webp" alt="STATICA Structure screen. Structural masonry: block family and four-story building" loading="lazy"><span>Structural masonry: block family and four-story building ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-madeira-trelica.webp" target="_blank" rel="noopener"><img src="./media/tela-madeira-trelica.webp" alt="STATICA Structure screen. Timber: roof truss generated in 3D" loading="lazy"><span>Timber: roof truss generated in 3D ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-madeira-estabilidade.webp" target="_blank" rel="noopener"><img src="./media/tela-madeira-estabilidade.webp" alt="STATICA Structure screen. Timber: global stability per NBR 7190" loading="lazy"><span>Timber: global stability per NBR 7190 ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-aco-arco.webp" target="_blank" rel="noopener"><img src="./media/tela-aco-arco.webp" alt="STATICA Structure screen. Steel: generation of a full arch structure" loading="lazy"><span>Steel: generation of a full arch structure ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-aco-deformada.webp" target="_blank" rel="noopener"><img src="./media/tela-aco-deformada.webp" alt="STATICA Structure screen. Steel: deformed shape and displacements in 3D" loading="lazy"><span>Steel: deformed shape and displacements in 3D ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-reservatorio.webp" target="_blank" rel="noopener"><img src="./media/tela-reservatorio.webp" alt="STATICA Structure screen. Retaining structures: buried tank and reinforcement" loading="lazy"><span>Retaining structures: buried tank and reinforcement ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-conf-viga.png" target="_blank" rel="noopener"><img src="./media/tela-conf-viga.png" alt="STATICA Structure screen. Beam check: loads, moment and shear" loading="lazy"><span>Beam check: loads, moment and shear ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-conf-pilar.png" target="_blank" rel="noopener"><img src="./media/tela-conf-pilar.png" alt="STATICA Structure screen. Column check: loads and second-order effects" loading="lazy"><span>Column check: loads and second-order effects ↗</span></a></figure>
+      </div>
+      <h3 class="sub-heading" data-reveal>The software at work</h3>
+      <figure class="life-wide" data-reveal><video controls preload="none" playsinline poster="./media/poster-st-concreto.jpg" aria-label="STATICA Structure: reinforced concrete"><source src="./media/st-concreto.mp4" type="video/mp4"></video><figcaption>Reinforced concrete · from 3D model to drawings · 1:18</figcaption></figure>
+      <div class="soft-tall">
+        <figure data-reveal><video controls preload="none" playsinline poster="./media/poster-st-metalica-escada.jpg" aria-label="Steel structure and stair"><source src="./media/st-metalica-escada.mp4" type="video/mp4"></video><figcaption>Steel structure and stair · 1:00</figcaption></figure>
+        <figure data-reveal><video controls preload="none" playsinline poster="./media/poster-st-metalica-cobertura.jpg" aria-label="Bracing and roof"><source src="./media/st-metalica-cobertura.mp4" type="video/mp4"></video><figcaption>Bracing and roof · 0:22</figcaption></figure>
+        <figure data-reveal><video controls preload="none" playsinline poster="./media/poster-st-madeira.jpg" aria-label="Timber design in my software"><source src="./media/st-madeira.mp4" type="video/mp4"></video><figcaption>Timber design · frame and roof · 0:18</figcaption></figure>
+        <figure data-reveal><video controls preload="none" playsinline poster="./media/poster-st-metalica-ligacoes.jpg" aria-label="Steel connections"><source src="./media/st-metalica-ligacoes.mp4" type="video/mp4"></video><figcaption>Steel connections · 0:14</figcaption></figure>
+        <figure class="soft-short" data-reveal><video controls preload="none" playsinline poster="./media/poster-st-reel.jpg" aria-label="STATICA in a short video"><source src="./media/st-reel.mp4" type="video/mp4"></video><figcaption>STATICA in a short video · 0:20</figcaption></figure>
+      </div>
+      <h3 class="sub-heading" data-reveal>STATICA Foundations, also made by me</h3>
+      <p class="lead" data-reveal>Another piece of software produced by me. It designs foundations from the load plan, SPT soundings and load tests, with capacity, sizing, retaining and A1 drawing sheets.</p>
+      <div class="screens">
+        <figure data-reveal><a href="./media/tela-fund-planta3d.jpg" target="_blank" rel="noopener"><img src="./media/tela-fund-planta3d.jpg" alt="STATICA Foundations screen. Foundations: layout plan and 3D view of piles and caps (sample project)" loading="lazy"><span>Foundations: layout plan and 3D view of piles and caps (sample project) ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-fund-sondagem.jpg" target="_blank" rel="noopener"><img src="./media/tela-fund-sondagem.jpg" alt="STATICA Foundations screen. SPT boring logs, meter by meter" loading="lazy"><span>SPT boring logs, meter by meter ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-fund-prancha.jpg" target="_blank" rel="noopener"><img src="./media/tela-fund-prancha.jpg" alt="STATICA Foundations screen. A1 drawing sheet of foundation caps" loading="lazy"><span>A1 drawing sheet of foundation caps ↗</span></a></figure>
+      </div>
+      <h3 class="sub-heading" data-reveal>STATICA Modeler, also made by me</h3>
+      <p class="lead" data-reveal>My free-form 3D modeling program: draw on a plane, push and pull to give volume, families of doors, windows and roofs, rendering to image or video, and file exchange such as IFC and DXF.</p>
+      <div class="screens">
+        <figure data-reveal><a href="./media/tela-modelador-3d.jpg" target="_blank" rel="noopener"><img src="./media/tela-modelador-3d.jpg" alt="STATICA Modeler screen. Modeler: house in 3D perspective (ready-made model)" loading="lazy"><span>Modeler: house in 3D perspective (ready-made model) ↗</span></a></figure>
+        <figure data-reveal><a href="./media/tela-modelador-planta.jpg" target="_blank" rel="noopener"><img src="./media/tela-modelador-planta.jpg" alt="STATICA Modeler screen. House plan, with a cut at 1.2 m" loading="lazy"><span>House plan, with a cut at 1.2 m ↗</span></a></figure>
+      </div>
+    </section>
+
+    <section class="works inset" id="videos" aria-labelledby="videos-titulo">
+      <div class="section-id" data-reveal><span>06 / AUDIOVISUAL COLLECTION</span><span>VIDEOS 01—13</span></div>
+      <h2 id="videos-titulo" data-reveal>Still <em>Standing.</em></h2>
+      <p class="lead" data-reveal>My videos from the series Ainda de Pé (“Still Standing”), about structures, architecture and construction, along with demos of my software. The videos are narrated in Portuguese.</p>
+      <div class="cinema">
+        <div class="screen">
+          <video id="film-player" controls playsinline preload="none" poster="./media/filme-arquitetura.jpg" aria-label="Architecture and structure"></video>
+          <div class="screen-caption" aria-live="polite"><span class="case-type" id="film-kind">Architecture</span><h3 id="film-title">Architecture and structure</h3><p id="film-description">How structural decisions shape architectural space.</p></div>
+          <p id="film-error" role="status" hidden>The video could not be loaded. Try playing it again.</p>
+        </div>
+        <div class="playlist" role="group" aria-label="Choose a video">
+          <p class="playlist-label">Ainda de Pé series</p>
+          <button class="film-option" type="button" aria-pressed="true" data-film="arquitetura" data-poster="filme-arquitetura.jpg" data-description="How structural decisions shape architectural space."><img src="./media/filme-arquitetura.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Architecture</span><strong>Architecture and structure</strong></span><time datetime="PT7M30S">7:30</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="masp" data-poster="poster-masp.jpg" data-description="Conceptual diagrams of the MASP structure: free span, prestressing, hangers and the load path."><img src="./media/poster-masp.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Structures</span><strong>MASP: the load path</strong></span><time datetime="PT1M">1:00</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="shanghai" data-poster="poster-shanghai.jpg" data-description="3D structural modeling of the Shanghai Tower, from the core to the outer structure."><img src="./media/poster-shanghai.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Structures</span><strong>Shanghai Tower: structural modeling</strong></span><time datetime="PT41S">0:41</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="alvenaria" data-poster="filme-alvenaria.jpg" data-description="A look at modulation, masonry and the possibilities of this building system."><img src="./media/filme-alvenaria.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Construction</span><strong>Modern masonry design</strong></span><time datetime="PT8M22S">8:22</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="alvenaria-estrutural" data-poster="poster-alvenaria-estrutural.jpg" data-description="A presentation on structural masonry."><img src="./media/poster-alvenaria-estrutural.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Construction</span><strong>Structural masonry</strong></span><time datetime="PT8M48S">8:48</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="projeto-estrutural" data-poster="poster-projeto-estrutural.jpg" data-description="A presentation on structural design."><img src="./media/poster-projeto-estrutural.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Design</span><strong>Structural design</strong></span><time datetime="PT8M19S">8:19</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="roteiro-projeto" data-poster="poster-roteiro-projeto.jpg" data-description="The stages of a structural design project."><img src="./media/poster-roteiro-projeto.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Design</span><strong>Structural design roadmap</strong></span><time datetime="PT7M49S">7:49</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="cad-tqs" data-poster="poster-cad-tqs.jpg" data-description="A presentation on working with CAD/TQS."><img src="./media/poster-cad-tqs.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Software</span><strong>Mastering CAD/TQS</strong></span><time datetime="PT7M45S">7:45</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="decks-madeira" data-poster="poster-decks-madeira.jpg" data-description="The engineering behind a wooden deck."><img src="./media/poster-decks-madeira.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Timber</span><strong>Wooden decks: engineering</strong></span><time datetime="PT9M24S">9:24</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="decks-instalacao" data-poster="poster-decks-instalacao.jpg" data-description="Precautions for installing a deck safely."><img src="./media/poster-decks-instalacao.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Timber</span><strong>Decks: safe installation</strong></span><time datetime="PT6M7S">6:07</time></button>
+          <p class="playlist-label">STATICA and engineering</p>
+          <button class="film-option" type="button" aria-pressed="false" data-film="statica-steel-timber" data-poster="statica-steel-timber-poster.webp" data-description="Silent demonstration of a steel truss roof and its color-coded analysis results, followed by a timber frame in 2D and 3D."><img src="./media/statica-steel-timber-poster.webp" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Structural modeling</span><strong>Steel and timber structures in STATICA</strong></span><time datetime="PT15.533S">0:16</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="structural-analysis" data-poster="structural-analysis-poster.webp" data-description="Animation about the load path, internal forces and stability of a structure."><img src="./media/structural-analysis-poster.webp" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Structural engineering</span><strong>Structural engineering: the load path</strong></span><time datetime="PT1M31S">1:31</time></button>
+          <button class="film-option" type="button" aria-pressed="false" data-film="cargas" data-poster="poster-cargas.jpg" data-description="Permanent and variable loads acting on a building."><img src="./media/poster-cargas.jpg" width="240" height="135" alt="" loading="lazy"><span><span class="film-tag">Structures</span><strong>Where loads come from</strong></span><time datetime="PT39S">0:39</time></button>
+        </div>
+      </div>
+      <p class="credit"><img src="./media/aindadepee.jpg" width="54" height="54" alt="AINDADEPEE" loading="lazy"><span>Ainda de Pé · my video series</span></p>
+    </section>
+
+    <section class="works inset" id="anfitrioes" aria-labelledby="anfitrioes-titulo">
+      <div class="section-id" data-reveal><span>07 / FOR WORLDPACKERS HOSTS</span><span>COLLABORATION</span></div>
+      <h2 id="anfitrioes-titulo" data-reveal>How I can <em>help.</em></h2>
+      <p class="lead" data-reveal>I lived on a farm at ten and I adapt to every kind of practical, everyday work. When I am welcomed into your home or your project, I can help wherever needed and follow the routine of the household or the team.</p>
+      <dl class="columns">
+        <div data-reveal><dt>Practical, everyday work</dt><dd>Helping with day-to-day tasks, with measurements, organizing materials and maintenance agreed with the team.</dd></div>
+        <div data-reveal><dt>Drawings and documentation</dt><dd>Preparing sketches, recording measurements and organizing the information the team needs for the next stages.</dd></div>
+        <div data-reveal><dt>Photography and video</dt><dd>Photographing activities and editing short videos to show the team’s work.</dd></div>
+      </dl>
+      <div class="actions">
+        <button type="button" class="text-link" id="copy-intro">COPY INTRODUCTION <span>↗</span></button>
+        <button type="button" class="text-link" id="print-brief">PRINT ONE-PAGE PROFILE <span>↗</span></button>
+      </div>
+      <p id="copy-status" role="status"></p>
+      <textarea id="intro-fallback" rows="6" aria-label="Introduction to copy" readonly hidden></textarea>
+    </section>
+  </main>
+
+  <footer class="footer inset" id="contato">
+    <div class="section-id"><span>STATICA / LIFE AND ENGINEERING</span><span>PARANÁ · BRAZIL</span></div>
+    <h2 data-reveal>Shall we build a <em>future of hope?</em></h2>
+    <div class="footer-links">
+      <div><span>E-MAIL</span><a href="mailto:rdrstructural@gmail.com">rdrstructural@gmail.com ↗</a></div>
+      <div><span>LOCAL TIME</span><time id="clock">00:00:00</time></div>
+      <div><span>INDEX</span><a href="#pranchas">Drawings ↑</a></div>
+      <div><span>LANGUAGE</span><a href="./index.html">Português ↗</a></div>
+    </div>
+    <p class="brand-note">STATICA is my logo: the personal brand I sign my projects and software with. It is not a company.</p>
+    <div class="footer-end"><span>© 2026</span><span>STATICA · Eng. Rodolfo Scalone Bordin · CREA PR-194341/D</span></div>
+  </footer>
+
+  <dialog class="media-dialog case-dialog" id="case-dialog" aria-labelledby="case-title">
+    <button type="button" data-close>{ CLOSE }</button>
+    <div>
+      <span class="case-type"></span>
+      <h2 id="case-title"></h2>
+      <p id="case-description"></p>
+      <dl id="case-notes" hidden></dl>
+      <figure id="case-detail" hidden><img id="case-preview" alt=""><figcaption id="case-caption"></figcaption></figure>
+    </div>
+    <img id="case-sheet" alt="">
+    <a class="text-link" id="case-full" target="_blank" rel="noopener">OPEN DRAWING AT ORIGINAL SIZE <span>↗</span></a>
+  </dialog>
+
+  <article class="print-brief" aria-labelledby="brief-title">
+    <header><div><p>PROFILE FOR WORLDPACKERS HOSTS</p><h1 id="brief-title">Rodolfo Scalone Bordin</h1><p>Civil engineer · Paraná, Brazil</p></div></header>
+    <section><h2>Education and experience</h2><p>Civil engineer specialized in structural calculation and design, with experience in electrical and plumbing installations, construction execution and project management. My postgraduate training covers construction execution, reinforced concrete and foundations.</p></section>
+    <section><h2>Own software</h2><p>I developed STATICA Structure, software of my own authorship with modules for reinforced concrete, steel, timber, steel frame, structural masonry, retaining structures, foundations, decks, mixed structures and checking. I also made STATICA Foundations and STATICA Modeler.</p></section>
+    <section><h2>How I can contribute</h2><ul><li>Support day-to-day tasks, take measurements, organize materials and help with maintenance agreed with the team.</li><li>Prepare sketches, organize documentation and record the progress of the work.</li><li>Photograph activities, edit short videos and help transport materials.</li></ul></section>
+    <section><h2>Sport and community</h2><p>I played competitive volleyball for 15 years as a registered athlete. In my mother’s social projects, I helped with photography and transporting materials. I lived on a farm at ten and feel at ease with practical work and varied routines.</p></section>
+    <section><h2>Languages</h2><p>Portuguese. I am finishing the final stage of my technical English studies and working toward fluency.</p></section>
+    <footer>STATICA is my logo, my personal brand.<br>STATICA · Eng. Rodolfo Scalone Bordin · CREA PR-194341/D</footer>
+  </article>
+  <div class="loader" aria-hidden="true"><span>STATICA<br><i>ENG. RODOLFO BORDIN</i></span><strong>000</strong><span>( 00 / ENTRY )</span></div>
+</body>
+</html>

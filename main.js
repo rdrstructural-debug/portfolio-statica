@@ -2,6 +2,7 @@ import { mountOrb } from './orb.js';
 
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
+const EN = document.documentElement.lang === 'en';
 const asset = name => new URL('./media/' + name, import.meta.url).href;
 
 // Entrada, esfera e revelação na rolagem
@@ -48,7 +49,7 @@ window.addEventListener('scroll', updateProgress, { passive: true });
 window.addEventListener('resize', updateProgress, { passive: true });
 updateProgress();
 
-const formatter = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', timeStyle: 'medium' });
+const formatter = new Intl.DateTimeFormat(EN ? 'en-GB' : 'pt-BR', { timeZone: 'America/Sao_Paulo', timeStyle: 'medium' });
 const updateClock = () => { $('#clock').textContent = formatter.format(new Date()); };
 updateClock();
 setInterval(updateClock, 1000);
@@ -62,8 +63,8 @@ menu.querySelectorAll('nav a').forEach(link => link.addEventListener('click', ()
 const player = $('#film-player');
 
 // Estudos selecionados
-const studyLabels = ['Foco do estudo', 'O que a prancha mostra', 'Escopo'];
-const studies = {
+const studyLabels = EN ? ['Study focus', 'What the drawing shows', 'Scope'] : ['Foco do estudo', 'O que a prancha mostra', 'Escopo'];
+const studiesPT = {
   edificio: {
     notes: [
       'Mostrar como a planta de um pavimento repetido se relaciona com o detalhamento dos elementos de concreto e com a fundação em estacas.',
@@ -90,6 +91,35 @@ const studies = {
     ],
   },
 };
+
+const studiesEN = {
+  edificio: {
+    notes: [
+      'Show how the plan of a repeated floor relates to the detailing of the concrete elements and to the pile foundation.',
+      '3D perspective, typical-floor formwork plan, reinforcement of beam V2 and column P6, and plans and sections of pile caps B2 and B4.',
+      'Portfolio study for a model residential building of 1,260 m², with ground floor and six upper floors.',
+    ],
+    file: 'concrete-formwork-reinforcement.png',
+    caption: 'Typical-floor formwork and reinforcement of column P6',
+  },
+  aco: {
+    notes: [
+      'Represent the frame modulation and roof bracing, with details of the connections and supports.',
+      'Isometric perspective, typical frame elevation, roof plan, beam–column connection and column base.',
+      'Portfolio study for a model 12 × 24 m warehouse, with frames every 6 m.',
+    ],
+    file: 'steel-connections.png',
+    caption: 'Beam–column connection and column base',
+  },
+  plumbing: {
+    notes: [
+      'Show the sewage path from the bathroom, kitchen and laundry to the external collection network.',
+      'Network plan, sewage isometric and bathroom enlargement, with diameters, slopes and flow direction indicated.',
+      'Excerpt of the sanitary sewer and venting sheet of a sample single-story house.',
+    ],
+  },
+};
+const studies = EN ? studiesEN : studiesPT;
 
 // Pranchas
 const details = $('#case-dialog');
@@ -138,7 +168,7 @@ function applyFilter(filter) {
   for (const card of cards) card.hidden = filter !== 'all' && card.dataset.field !== filter;
   $('#work-grid').classList.toggle('filtered', filter !== 'all');
   const count = cards.filter(card => !card.hidden).length;
-  $('#filter-status').textContent = `${count} ${count === 1 ? 'prancha exibida' : 'pranchas exibidas'}.`;
+  $('#filter-status').textContent = EN ? `${count} ${count === 1 ? 'drawing shown' : 'drawings shown'}.` : `${count} ${count === 1 ? 'prancha exibida' : 'pranchas exibidas'}.`;
   updateProgress();
 }
 for (const button of $$('[data-filter]')) button.addEventListener('click', () => applyFilter(button.dataset.filter));
@@ -178,7 +208,9 @@ document.addEventListener('play', event => {
 }, true);
 
 // Anfitriões
-const introduction = 'Olá! Sou Rodolfo Scalone Bordin, engenheiro civil do Paraná. Sou especializado em cálculo estrutural e tenho experiência prática em obras. Joguei vôlei competitivo por 15 anos como atleta federado e colaborei em projetos sociais com fotografia e transporte de materiais. Tenho interesse no seu projeto na Worldpackers e posso ajudar com tarefas práticas, atividades do dia a dia e o que mais combinarmos. Gostaria de saber o que a equipe precisa.';
+const introductionPT = 'Olá! Sou Rodolfo Scalone Bordin, engenheiro civil do Paraná. Sou especializado em cálculo estrutural e tenho experiência prática em obras. Joguei vôlei competitivo por 15 anos como atleta federado e colaborei em projetos sociais com fotografia e transporte de materiais. Tenho interesse no seu projeto na Worldpackers e posso ajudar com tarefas práticas, atividades do dia a dia e o que mais combinarmos. Gostaria de saber o que a equipe precisa.';
+const introductionEN = 'Hello! I am Rodolfo Scalone Bordin, a civil engineer from Paraná, Brazil. I specialize in structural calculation and have hands-on construction experience. I played competitive volleyball for 15 years as a registered athlete and have contributed to social projects with photography and transporting materials. I am interested in your project on Worldpackers and can help with practical tasks, day-to-day activities and whatever else we agree on. I would like to know what the team needs.';
+const introduction = EN ? introductionEN : introductionPT;
 $('#copy-intro').addEventListener('click', async () => {
   const fallback = $('#intro-fallback');
   const url = new URL(location.href);
@@ -188,13 +220,13 @@ $('#copy-intro').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(message);
     fallback.hidden = true;
-    $('#copy-status').textContent = 'Apresentação copiada.';
+    $('#copy-status').textContent = EN ? 'Introduction copied.' : 'Apresentação copiada.';
   } catch {
     fallback.value = message;
     fallback.hidden = false;
     fallback.focus();
     fallback.select();
-    $('#copy-status').textContent = 'O texto está selecionado e pronto para copiar.';
+    $('#copy-status').textContent = EN ? 'The text is selected and ready to copy.' : 'O texto está selecionado e pronto para copiar.';
   }
 });
 $('#print-brief').addEventListener('click', () => window.print());
