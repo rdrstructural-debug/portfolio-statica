@@ -254,9 +254,7 @@ export const software = {
   atWork: [
     ["Reinforced concrete · from 3D model to drawings · 1:18", "st-concreto.mp4", "poster-st-concreto.jpg"],
     ["Steel structure and stair · 1:00", "st-metalica-escada.mp4", "poster-st-metalica-escada.jpg"],
-    ["Bracing and roof · 0:22", "st-metalica-cobertura.mp4", "poster-st-metalica-cobertura.jpg"],
     ["Timber design · frame and roof · 0:18", "st-madeira.mp4", "poster-st-madeira.jpg"],
-    ["Steel connections · 0:14", "st-metalica-ligacoes.mp4", "poster-st-metalica-ligacoes.jpg"],
     ["STATICA in a short video · 0:20", "st-reel.mp4", "poster-st-reel.jpg"],
   ] as (readonly [string, string, string])[],
   foundations: {
