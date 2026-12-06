@@ -124,14 +124,17 @@ figcaption,.modules span{display:block;font-size:10px;letter-spacing:.08em;text-
 @media(max-width:1000px){.study-links{grid-template-columns:1fr}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work:nth-child(n),.work:nth-child(even),.work:nth-child(odd){margin-top:0}}
 @media(max-width:600px){.work-grid{grid-template-columns:1fr}.work:nth-child(even){margin-top:0}.work-title h3{font-size:clamp(18px,5.4vw,24px)}}
 /* Fotos espalhadas pela história */
-.photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:0 0 1.6em;max-width:62ch}
+.photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;align-items:start;margin:0 0 1.6em;max-width:62ch}
 .photo-row figure{margin:0}
-.photo-row img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#10172a}
+.photo-row img{display:block;width:100%;height:auto;background:#10172a}
 .photo-row:has(figure:only-child){grid-template-columns:minmax(0,320px)}
 
 /* Rodapé com seletor de idioma */
 .footer-links{grid-template-columns:1.4fr 1fr 1fr 1fr}
 @media(max-width:900px){.footer-links{grid-template-columns:1fr 1fr}}
+
+.contact-line{font-size:clamp(14px,1.4vw,19px)}
+.contact-line a{color:#a5e7ff;text-decoration:underline}
 
 #copy-status{margin-top:16px;font-size:13px;color:#a5e7ff;min-height:1.2em}
 #intro-fallback{width:min(640px,100%);margin-top:12px;background:#080b15;color:#f0f3fc;border:1px solid #8498ba4a;padding:14px;font:inherit}
