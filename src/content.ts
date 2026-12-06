@@ -290,8 +290,8 @@ export const videos = {
   staticaTitle: "STATICA and engineering",
   statica: [
     ["Structural modeling", "Steel and timber structures in STATICA", "0:16", "statica-steel-timber.mp4", "statica-steel-timber-poster.webp", "Silent demonstration of a steel truss roof and its color-coded analysis results, followed by a timber frame in 2D and 3D."],
-    ["Structural engineering", "Structural engineering: the load path", "1:31", "structural-analysis.mp4", "structural-analysis-poster.webp", "Animation about the load path, internal forces and stability of a structure."],
-    ["Structures", "Where loads come from", "0:39", "cargas.mp4", "poster-cargas.jpg", "Permanent and variable loads acting on a building."],
+    ["Structural engineering", "Structural engineering: the load path", "1:31", "structural-analysis.mp4", "structural-analysis-poster.webp", "Made by me for my basic structural design (concepção estrutural) classes for civil engineering students: the load path, internal forces and stability of a structure."],
+    ["Structures", "Where loads come from", "0:39", "cargas.mp4", "poster-cargas.jpg", "Also made by me for my basic structural design classes for civil engineering students: the permanent and variable loads acting on a building."],
   ] as (readonly string[])[],
   caption: ["aindadepee.jpg", "Ainda de Pé · my video series"],
 };
