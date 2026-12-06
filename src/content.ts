@@ -293,6 +293,7 @@ export const hosts = {
     ["Practical, everyday work", "Helping with day-to-day tasks, with measurements, organizing materials and maintenance agreed with the team."],
     ["Drawings and documentation", "Preparing sketches, recording measurements and organizing the information the team needs for the next stages."],
     ["Photography and video", "Photographing activities and editing short videos to show the team’s work."],
+    ["Teaching math and physics", "As a structural engineer, I work with physics, calculus and mathematics all the time. I can turn that into simple, fun explanations and give math and physics lessons to children and young people, as I already do with private lessons and mentoring."],
   ],
   skillsTitle: "My skills",
   skillsLead: "These are the skills I selected on Worldpackers, with my honest level for each one.",
@@ -310,7 +311,7 @@ export const hosts = {
     name: "Rodolfo Scalone Bordin",
     sub: "Civil engineer · Paraná, Brazil",
     sections: [
-      ["Education and experience", "Civil engineer specialized in structural calculation and design, with experience in electrical and plumbing installations, construction execution and project management. My postgraduate training covers construction execution, reinforced concrete and foundations."],
+      ["Education and experience", "Civil engineer specialized in structural calculation and design, with experience in electrical and plumbing installations, construction execution and project management. My postgraduate training covers construction execution, reinforced concrete and foundations. My daily work is full of physics, calculus and mathematics, so I can also teach these subjects, including to children."],
       ["Own software", "I developed STATICA Structure, software of my own authorship with modules for reinforced concrete, steel, timber, steel frame, structural masonry, retaining structures, foundations, decks, mixed structures and checking. I also made STATICA Foundations and STATICA Modeler."],
       ["Sport and community", "I played competitive volleyball for 15 years as a registered athlete. In my mother’s social projects, I helped with photography and transporting materials. I lived on a farm at ten and feel at ease with practical work and varied routines."],
       ["Languages", "Portuguese. Almost fluent English (not total yet), with ongoing study of technical English to reach fluency."],
@@ -319,6 +320,7 @@ export const hosts = {
       "Support day-to-day tasks, take measurements, organize materials and help with maintenance agreed with the team.",
       "Prepare sketches, organize documentation and record the progress of the work.",
       "Photograph activities, edit short videos and help transport materials.",
+      "Give math and physics lessons to children, and teach sports, using my daily work with physics and calculation.",
     ],
   },
 };
