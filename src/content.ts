@@ -49,12 +49,15 @@ export const about = {
 export const logo = {
   label: "The logo / why the name",
   title: "Why STATICA?",
-  image: ["hero.webp", "Drawing of a large building with an S in the middle, the STATICA logo"],
-  caption: "STATICA · the logo drawn as a building",
+  image: ["hero.webp", "Drawing of the CCTV Headquarters in Beijing with a large S in the middle of its opening, the STATICA logo"],
+  caption: "STATICA · the logo, an S inside the CCTV Headquarters in Beijing",
   paragraphs: [
     "The name comes from statics, the part of physics we study in engineering: the study of bodies at rest, in balance. A structure that stands still, carrying its loads and not moving, is exactly what a structural engineer designs.",
     "The S in the middle of the drawing comes from Scalone, my surname on my mother’s side. That is the S in Rodolfo Scalone Bordin.",
     "So the logo joins the two things I sign: the physics of a body at rest, and my family name.",
+    "The building in the drawing is a real one, and it is Chinese: the CCTV Headquarters, in Beijing. It was designed by OMA, the office of Rem Koolhaas and Ole Scheeren, and it is about 234 m tall, with around 51 floors. It is not a tower pointing up: it is a loop.",
+    "Its structure is what makes it special. Two towers lean toward each other and are joined at the base and at the top by an overhanging section, which cantilevers about 75 m in the air. The structural engineering was by Arup. The facade is a steel diagonal grid, a kind of tube around the building, and its pattern is not regular: the diagonals are denser where the forces are larger and lighter where they are smaller, so you can almost see the loads flowing through the structure.",
+    "As a structural engineer, I find this building fascinating because it breaks the idea that a tall building has to be a simple tower. Placing the S in the middle of it was my own idea: the S sits in the opening of the loop, the empty space between the legs of the structure.",
   ],
 };
 
