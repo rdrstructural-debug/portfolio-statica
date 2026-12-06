@@ -326,6 +326,7 @@ export default function App() {
           </div>
           <FilmList title={videos.seriesTitle} list={videos.series} current={film[3]} onPick={pickFilm} />
           <FilmList title={videos.staticaTitle} list={videos.statica} current={film[3]} onPick={pickFilm} />
+          <p className="max-w-3xl text-white/70">{videos.classNote}</p>
           <Photos list={[videos.caption]} cols="max-w-xl" />
           <p className={LABEL}>{videos.caption[1]}</p>
         </Section>
