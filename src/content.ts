@@ -146,8 +146,6 @@ export const life = {
     [
       "More music",
       [
-        ["Music · Guitar session · 0:52", "violao-2.mp4", "poster-violao-2.jpg"],
-        ["Music · Guitar, audio only · 0:25", "violao-3.mp4", "poster-violao-3.jpg"],
         ["Music · Guitar practice · 1:00", "violao-4.mp4", "poster-violao-4.jpg"],
         ["Music · Guitar practice · 0:36", "violao-5.mp4", "poster-violao-5.jpg"],
       ],
