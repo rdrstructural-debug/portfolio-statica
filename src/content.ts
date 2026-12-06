@@ -282,7 +282,7 @@ export const videos = {
   seriesTitle: "Ainda de Pé series",
   // [categoria, título, duração, arquivo de vídeo, pôster, descrição]
   series: [
-    ["Architecture", "Architecture and structure", "7:30", "arquitetura.mp4", "filme-arquitetura.jpg", "How structural decisions shape architectural space."],
+    ["Architecture", "Architecture and structure", "7:30", "arquitetura.mp4", "filme-arquitetura.jpg", "Why architects should know the basics of structures: it avoids rework, saves time, keeps deadlines and protects the budget. Early structural thinking heads off the problems that otherwise show up on site, when fixing them costs the most."],
     ["Construction", "Structural masonry", "8:48", "alvenaria-estrutural.mp4", "poster-alvenaria-estrutural.jpg", "A presentation on structural masonry."],
     ["Design", "Structural design", "8:19", "projeto-estrutural.mp4", "poster-projeto-estrutural.jpg", "A presentation on structural design."],
     ["Software", "Mastering CAD/TQS", "7:45", "cad-tqs.mp4", "poster-cad-tqs.jpg", "A presentation on working with CAD/TQS."],
