@@ -319,7 +319,7 @@ export default function App() {
         </Section>
 
         {/* Hosts */}
-        <Section id="anfitrioes" label={`07 / ${hosts.kicker} · volunteering`} title={hosts.title}>
+        <Section id="anfitrioes" label={`07 / ${hosts.kicker} · collaboration`} title={hosts.title}>
           <p className={BODY}>{hosts.lead}</p>
           <Cards list={hosts.cards} />
           <div className="flex flex-col gap-6 border border-white/10 p-6 sm:p-10">
@@ -334,7 +334,7 @@ export default function App() {
               </div>
             ))}
             <div className="flex flex-col gap-2">
-              <h4 className="text-lg font-semibold">What volunteers can do and learn</h4>
+              <h4 className="text-lg font-semibold">How I can contribute</h4>
               <Lines list={hosts.profile.contribute} />
             </div>
           </div>
