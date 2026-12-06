@@ -1,4 +1,5 @@
 import { mountOrb } from './orb.js';
+import './cursor.js';
 
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
