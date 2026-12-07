@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { montarFigura } from "./figura";
-import { about, captioned, crea, logo, drawings, email, engineering, footer, hosts, intro, life, media, nav, software, story, videos } from "./content";
+import { about, captioned, crea, logo, drawings, email, engineering, footer, hosts, intro, life, media, nav, presentation, software, story, videos } from "./content";
 
 // Layout da página "Rodolfo Scalone Bordin": papel verde-claro, tinta escura, acento limão,
 // DM Sans nos títulos e IBM Plex Mono nos rótulos. Estilos em index.css.
@@ -243,14 +243,25 @@ export default function App() {
               <em>engineering.</em>
             </h1>
             <p>{intro.kicker} {intro.lead}</p>
-            <a className="pilula escura" href="#historia">See my story <span>↘</span></a>
+            <div className="flex flex-wrap gap-3">
+              <a className="pilula escura" href="#meet">Watch my video <span>↘</span></a>
+              <a className="pilula" href="#historia">See my story <span>↘</span></a>
+            </div>
           </div>
           <Figura />
           <div className="hero-base mono">
             <span>00 / Rodolfo Scalone Bordin</span>
-            <a href="#sobre">Scroll to read ↓</a>
+            <a href="#meet">Scroll to read ↓</a>
           </div>
         </section>
+
+        {/* Vídeo de apresentação */}
+        <Section id="meet" label={presentation.label} title={presentation.title} side={presentation.side}>
+          <figure className="mx-auto flex w-full max-w-4xl flex-col gap-3">
+            <Video file={presentation.video[1]} poster={presentation.video[2]} label={presentation.video[0]} />
+            <figcaption className={LABEL}>{presentation.video[0]}</figcaption>
+          </figure>
+        </Section>
 
         {/* About */}
         <section id="sobre" className="espaco margem">

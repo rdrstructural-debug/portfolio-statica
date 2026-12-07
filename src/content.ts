@@ -33,6 +33,14 @@ export const intro = {
   title: ["Rodolfo Scalone Bordin.", "Far beyond engineering."],
 };
 
+export const presentation = {
+  label: "My video",
+  title: "Meet me.",
+  side: "A message for Worldpackers hosts, in English.",
+  // [legenda, arquivo de vídeo, pôster]
+  video: ["My presentation video · 3:52", "apresentacao-worldpackers.mp4", "poster-apresentacao-worldpackers.jpg"],
+};
+
 export const about = {
   place: "Paraná, BR",
   hello: "Hello.",
