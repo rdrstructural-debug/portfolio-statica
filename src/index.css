@@ -16,7 +16,7 @@ section{scroll-margin-top:100px}
 .margem{padding-inline:var(--m)}
 .mono{font:400 11px/1.4 var(--mono);letter-spacing:.05em;text-transform:uppercase}
 
-.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px 28px;padding:8px var(--m);background:#fffffff2;border-bottom:1px solid var(--azul)}
+.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px 28px;padding:8px var(--m);background:#fff;border-bottom:1px solid var(--azul)}
 .marca{font-weight:800;letter-spacing:.14em;color:var(--azul);white-space:nowrap}
 .topo nav{display:flex;gap:24px;margin-left:auto;font-weight:600;font-size:15px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 .topo nav a:hover{color:var(--azul);text-decoration:underline;text-underline-offset:6px}
