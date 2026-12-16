@@ -205,7 +205,7 @@ export default function App() {
         </Section>
 
         {/* Drawings */}
-        <Section id="drawings" label="04 / Drawings" title={drawings.title} side="STATICA technical portfolio, drawings 01—09.">
+        <Section id="drawings" label="04 / Drawings" title={drawings.title} side="STATICA technical portfolio, drawings 01—12.">
           <p className={BODY}>{drawings.lead}</p>
           <H3>Selected studies.</H3>
           <div className="grid gap-4 sm:grid-cols-3">
@@ -228,7 +228,7 @@ export default function App() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {items.map(([f, t, cat], i) => (
               <a key={f} href={media(f.replace(".webp", "-detalhe.webp"))} target="_blank" rel="noreferrer" className="group flex flex-col gap-3">
-                <img src={media(f)} alt={t} loading="lazy" className="aspect-[4/3] w-full rounded-[3px] bg-[#e2ebf6] object-cover" />
+                <img src={media(f)} alt={t} loading="lazy" className={`aspect-[4/3] w-full rounded-[3px] border border-[var(--linha)] bg-white ${f.startsWith("hid-") ? "object-contain" : "object-cover"}`} />
                 <span className={LABEL}>{String(i + 1).padStart(2, "0")} · {cat}</span>
                 <span className="text-xl font-semibold tracking-[-0.02em] group-hover:underline">{t}</span>
               </a>
