@@ -1,6 +1,6 @@
 import { useRef, useState, type ReactNode } from "react";
 import Torres from "./Torres";
-import { about, captioned, career, drawings, education, email, footer, hero, logo, media, nav, services, software, standards, videos } from "./content";
+import { about, career, drawings, education, email, footer, hero, logo, media, nav, services, software, standards, videos } from "./content";
 
 // Identidade STATICA (a do portfólio em PDF): azul sobre branco, tinta marinho, moldura de prancha.
 const LABEL = "mono text-[var(--meio)]";
@@ -40,7 +40,7 @@ function Video({ file, poster, label, autoPlay = false }: { file: string; poster
   return (
     <video key={file} controls autoPlay={autoPlay} preload={autoPlay ? "auto" : "none"} playsInline poster={media(poster)} aria-label={label} className="aspect-video w-full rounded-[3px] bg-black">
       <source src={media(file)} type="video/mp4" />
-      {captioned.has(file) && <track kind="subtitles" srcLang="en" label="English" src={media(file.replace(".mp4", ".en.vtt"))} default />}
+      
     </video>
   );
 }
@@ -81,7 +81,7 @@ function FilmList({ title, list, current, onPick }: { title: string; list: reado
 }
 
 export default function App() {
-  const [filter, setFilter] = useState("All");
+  const [filter, setFilter] = useState("Todos");
   const [film, setFilm] = useState<readonly string[]>(videos.series[0]);
   const [picked, setPicked] = useState(false); // só toca sozinho depois que a pessoa escolhe um filme
   const player = useRef<HTMLDivElement>(null);
@@ -91,29 +91,29 @@ export default function App() {
     player.current?.scrollIntoView({ behavior: "smooth", block: "center" }); // leva a tela até o player
   };
   const filterKey: Record<string, string> = {
-    Concrete: "Reinforced concrete",
-    Steel: "Steel structure",
-    Masonry: "Structural masonry",
-    "Drywall renovation": "Drywall framing",
-    Foundations: "Foundations",
-    Plumbing: "Plumbing design",
-    "Fire safety": "Fire safety",
-    Assessment: "Structural assessment",
+    Concreto: "Concreto armado",
+    "Aço": "Estrutura metálica",
+    Alvenaria: "Alvenaria estrutural",
+    "Reforma em drywall": "Drywall",
+    "Fundações": "Fundações",
+    "Hidráulica": "Projeto hidrossanitário",
+    "Incêndio": "Segurança contra incêndio",
+    Laudos: "Laudo estrutural",
   };
-  const items = drawings.items.filter(([, , cat]) => filter === "All" || cat === filterKey[filter]);
+  const items = drawings.items.filter(([, , cat]) => filter === "Todos" || cat === filterKey[filter]);
 
   return (
     <>
       <header className="topo">
         <a className="marca" href="#top">RODOLFO BORDIN</a>
-        <nav aria-label="Main navigation">
+        <nav aria-label="Navegação principal">
           {nav.map(([l, id]) => (
             <a key={id} href={`#${id}`}>{l}</a>
           ))}
-          <a href="#contact">Contact</a>
+          <a href="#contact">Contato</a>
         </nav>
-        <a className="logo" href="#top" aria-label="STATICA, back to top">
-          <img src={media("statica-logo.png")} alt="STATICA logo" />
+        <a className="logo" href="#top" aria-label="STATICA, voltar ao topo">
+          <img src={media("statica-logo.png")} alt="Logo STATICA" />
           <span>STATICA</span>
         </a>
       </header>
@@ -127,8 +127,8 @@ export default function App() {
               <p className="papel-cargo">{hero.role}</p>
               <p className="text-[var(--meio)]">{hero.base}</p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <a className="pilula escura" href="#drawings">See my drawings</a>
-                <a className="pilula" href="#software">See my software</a>
+                <a className="pilula escura" href="#drawings">Ver meus projetos</a>
+                <a className="pilula" href="#software">Ver meus softwares</a>
               </div>
             </div>
             <Torres />
@@ -143,21 +143,21 @@ export default function App() {
           </dl>
         </section>
 
-        <Section id="about" label="01 / About" title={about.title}>
+        <Section id="about" label="01 / Sobre" title={about.title}>
           {about.paragraphs.map((p) => (
             <p key={p.slice(0, 30)} className={BODY}>{p}</p>
           ))}
-          <H3>Workflow</H3>
+          <H3>Fluxo de trabalho</H3>
           <ol className="fluxo">
             {about.workflow.map((w) => <li key={w}>{w}</li>)}
           </ol>
-          <H3>Tools</H3>
+          <H3>Ferramentas</H3>
           <ul className="flex flex-wrap gap-2">
             {about.tools.map((t) => <li key={t} className="chip mono">{t}</li>)}
           </ul>
         </Section>
 
-        <Section id="services" label="02 / Services" title="Services.">
+        <Section id="services" label="02 / Serviços" title="Serviços.">
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {services.map(([t, d]) => (
               <li key={t} className="ficha">
@@ -166,7 +166,7 @@ export default function App() {
               </li>
             ))}
           </ul>
-          <H3>Reference standards</H3>
+          <H3>Normas de referência</H3>
           <dl className="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
             {standards.map(([n, t]) => (
               <div key={n} className="flex gap-3">
@@ -177,7 +177,7 @@ export default function App() {
           </dl>
         </Section>
 
-        <Section id="career" label="03 / Career" title="Career.">
+        <Section id="career" label="03 / Carreira" title="Carreira.">
           <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
             <ol className="linha-tempo">
               {career.map(([when, role, where, what]) => (
@@ -190,7 +190,7 @@ export default function App() {
               ))}
             </ol>
             <div>
-              <h3 className="sub !mt-0">Education</h3>
+              <h3 className="sub !mt-0">Formação</h3>
               <ul>
                 {education.map(([when, what, where]) => (
                   <li key={what} className="border-b border-[var(--linha)] py-4">
@@ -205,9 +205,9 @@ export default function App() {
         </Section>
 
         {/* Drawings */}
-        <Section id="drawings" label="04 / Drawings" title={drawings.title} side="STATICA technical portfolio, drawings 01—12.">
+        <Section id="drawings" label="04 / Projetos" title={drawings.title} side="Portfólio técnico STATICA, desenhos 01—12.">
           <p className={BODY}>{drawings.lead}</p>
-          <H3>Selected studies.</H3>
+          <H3>Estudos selecionados.</H3>
           <div className="grid gap-4 sm:grid-cols-3">
             {drawings.selected.map(([cat, t]) => (
               <div key={t} className="ficha">
@@ -216,7 +216,7 @@ export default function App() {
               </div>
             ))}
           </div>
-          <H3>All technical samples.</H3>
+          <H3>Todas as amostras técnicas.</H3>
           <div className="flex flex-wrap gap-3">
             {drawings.filters.map((f) => (
               <button key={f} onClick={() => setFilter(f)} className={`chip ${filter === f ? "ativo" : ""}`}>
@@ -237,10 +237,10 @@ export default function App() {
         </Section>
 
         {/* Software */}
-        <Section id="software" label="05 / Software" title={software.title} side="Developed by me.">
+        <Section id="software" label="05 / Software" title={software.title} side="Desenvolvido por mim.">
           <p className="max-w-3xl text-[clamp(1.25rem,2.5vw,1.75rem)] leading-snug font-semibold tracking-[-0.03em]">{software.lead1}</p>
           <p className={BODY}>{software.lead2}</p>
-          <a href="#videos" className="pilula escura self-start">Watch the steel and timber demo <span>↘</span></a>
+          <a href="#videos" className="pilula escura self-start">Ver a demonstração em aço e madeira <span>↘</span></a>
           <Photos list={[software.main]} cols="max-w-4xl" />
           <Photos list={software.modulePics} />
           <H3>{software.modulesTitle}</H3>
@@ -269,7 +269,7 @@ export default function App() {
         </Section>
 
         {/* Videos */}
-        <Section id="videos" label="06 / Videos" title={videos.title} side="Audiovisual collection.">
+        <Section id="videos" label="06 / Vídeos" title={videos.title} side="Acervo audiovisual.">
           <p className={BODY}>{videos.lead}</p>
           <div ref={player} className="flex max-w-4xl scroll-mt-10 flex-col gap-3">
             <span className={LABEL}>{film[0]}</span>
@@ -284,9 +284,9 @@ export default function App() {
           <p className={LABEL}>{videos.caption[1]}</p>
         </Section>
 
-        <Section id="logo" label="07 / My brand" title={logo.title} side={logo.label}>
-          <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_1fr]">
-            <figure className="flex flex-col gap-3">
+        <Section id="logo" label="07 / Minha marca" title={logo.title} side={logo.label}>
+          <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,320px)_1fr]">
+            <figure className="flex w-full max-w-xs flex-col gap-3">
               <img src={media(logo.image[0])} alt={logo.image[1]} loading="lazy" className="w-full rounded-[3px]" />
               <figcaption className={LABEL}>{logo.caption}</figcaption>
             </figure>
@@ -300,13 +300,13 @@ export default function App() {
       </main>
 
       <footer id="contact" className="rodape margem">
-        <p className="mono">08 / Contact</p>
+        <p className="mono">08 / Contato</p>
         <h2>{footer.title}</h2>
         <a className="email" href={`mailto:${email}`}>{email}</a>
         <p className="mt-6 max-w-xl text-sm opacity-80">{footer.note}</p>
         <div className="fim mono">
           <span>{footer.copy}</span>
-          <a href="#top">Back to top ↑</a>
+          <a href="#top">Voltar ao topo ↑</a>
         </div>
       </footer>
     </>

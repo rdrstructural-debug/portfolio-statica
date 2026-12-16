@@ -135,7 +135,7 @@ export default function Torres() {
 
   return (
     <figure className="torres">
-      <canvas ref={ref} role="img" aria-label="Line drawings of the CCTV Headquarters, Shanghai Tower, Canton Tower and the Gherkin, slowly rotating." />
+      <canvas ref={ref} role="img" aria-label="Desenhos em linhas da sede da CCTV, da Shanghai Tower, da Canton Tower e do Gherkin, girando devagar." />
       <figcaption className="mono">FIG. 01 · Complex structures</figcaption>
     </figure>
   );
